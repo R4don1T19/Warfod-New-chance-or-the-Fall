@@ -278,7 +278,7 @@ TextureImporter:
         width: 35
         height: 63
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -287,6 +287,28 @@ TextureImporter:
       bones: []
       spriteID: d4abaf7c94cf7334191fb426dd8b2cdd
       internalID: -988554720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Doors_5
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 35
+        width: 67
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 987c45fb9a489604ab11fbe1cd5045bc
+      internalID: 1404124226
       vertices: []
       indices: 
       edges: []
@@ -310,6 +332,7 @@ TextureImporter:
       Doors_2: -877094092
       Doors_3: 1298759211
       Doors_4: -988554720
+      Doors_5: 1404124226
       Doors_WorkCorridor_ B: -715391842
       Doors_WorkCorridor_A: -1717707255
       Doors_WorkCorridor_AS: 1633784968
