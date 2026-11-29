@@ -203,6 +203,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: HousesInWindows (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 2376689122508243295, guid: 9105829591fba21498e40c82a4b8305b, type: 3}
+      propertyPath: m_SortingOrder
+      value: -25
+      objectReference: {fileID: 0}
     - target: {fileID: 8748590513596760881, guid: 9105829591fba21498e40c82a4b8305b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 8.45
@@ -364,6 +368,10 @@ PrefabInstance:
     - target: {fileID: 1715274295575842573, guid: 9105829591fba21498e40c82a4b8305b, type: 3}
       propertyPath: m_Name
       value: HousesInWindows
+      objectReference: {fileID: 0}
+    - target: {fileID: 2376689122508243295, guid: 9105829591fba21498e40c82a4b8305b, type: 3}
+      propertyPath: m_SortingOrder
+      value: -25
       objectReference: {fileID: 0}
     - target: {fileID: 8748590513596760881, guid: 9105829591fba21498e40c82a4b8305b, type: 3}
       propertyPath: m_LocalPosition.x
