@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/ENDING.unity
+    guid: e5deb9bfae5939d4ab1b0e09c71543c8
+  - enabled: 1
     path: Assets/Scenes/Street1A.unity
     guid: e2cccc9b91fbb7e498035825c1781c7b
   - enabled: 1
@@ -27,6 +30,9 @@ EditorBuildSettings:
     path: Assets/Scenes/Street3B.unity
     guid: 7dce9b1198430374db5d1d0a1763178d
   - enabled: 1
+    path: Assets/Scenes/Street4.unity
+    guid: ae0d8f0d58278974082b3eda80fa8145
+  - enabled: 1
     path: Assets/Scenes/FrolansHouseCorridor1.unity
     guid: 03ddc4c6a1b9de042a5971a618804f97
   - enabled: 1
@@ -38,6 +44,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/FrolansHouseCorridor3.unity
     guid: e5acda94f9307344ca390d4c16a6e504
+  - enabled: 1
+    path: Assets/Scenes/FrolansHouseCorridor4.unity
+    guid: 398404cfa16e35d469e92a6169e54fe0
   - enabled: 1
     path: Assets/Scenes/FrolansWorkCorridor1A.unity
     guid: 38175d43d97e9b0479c2a3802327ae4f
@@ -68,6 +77,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/FrolansHouseRoom3B.unity
     guid: 75243ce14ab20254baca5e9e3383a4b9
+  - enabled: 1
+    path: Assets/Scenes/FrolansHouseRoom4.unity
+    guid: 00d9239423d7e29429fe74cc4c0edd8f
   - enabled: 1
     path: Assets/Scenes/FrolansWorkOffice1A.unity
     guid: f5f4203e5e297c24790c3d5b04472c3e
