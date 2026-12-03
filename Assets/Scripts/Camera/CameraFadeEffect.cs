@@ -20,8 +20,8 @@ public class CameraFadeEffect : MonoBehaviour
     }
     public IEnumerator FadeEffect(float targetAlfa, float duration)
     {
-        float startAlfa = FadeImage.color.a;
         float time = 0;
+        float startAlfa = FadeImage.color.a;
         while (time < duration)
         {
             time += Time.deltaTime;
