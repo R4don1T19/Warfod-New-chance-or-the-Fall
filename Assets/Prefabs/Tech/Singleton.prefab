@@ -1007,6 +1007,11 @@ MonoBehaviour:
   textField: {fileID: 8753643498592767769}
   bottom: {fileID: 2368821024535650311}
   pauseBeforeReaction: 3
+  UIPaper: {fileID: 8007799730823497371}
+  PaperType:
+  - {fileID: -7519252616926764995, guid: 513a1152397bcea47950cbef796eff14, type: 3}
+  - {fileID: -108011233724583979, guid: 9127ef3531a548b49a17a56e49ca9a38, type: 3}
+  - {fileID: -4181906289457810447, guid: 6ea51aff09974fa4389b52cd79cd0f5e, type: 3}
 --- !u!1 &7933532500757466070
 GameObject:
   m_ObjectHideFlags: 0
