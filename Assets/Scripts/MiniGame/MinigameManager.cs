@@ -1,6 +1,7 @@
 using UnityEngine;
 using TMPro;
 using System.Collections;
+using UnityEngine.UI;
 
 public class MinigameManager : MonoBehaviour
 {
@@ -9,6 +10,8 @@ public class MinigameManager : MonoBehaviour
     [SerializeField] private TMP_Text textField;
     [SerializeField] private TMP_Text bottom;
     [SerializeField] private float pauseBeforeReaction;
+    [SerializeField] private Image UIPaper;
+    [SerializeField] private Sprite[] PaperType;
     public static MinigameManager Instance;
     private bool IsRunning = false;
 
@@ -38,6 +41,7 @@ public class MinigameManager : MonoBehaviour
         {
             foreach (MinigameSample news in newspaper.newspaper)
             {
+                UIPaper.sprite = PaperType[(int)news.paperType];
                 header.text = news.header;
                 textField.text = news.text;
                 bottom.text = news.bottom;
