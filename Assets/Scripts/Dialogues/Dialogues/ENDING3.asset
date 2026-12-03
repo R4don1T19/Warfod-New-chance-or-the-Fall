@@ -20,16 +20,15 @@ MonoBehaviour:
       OpponentSprite: {fileID: -5699917723795215382, guid: 29c1e82f9b73d904d9b01b54ec5fce71, type: 3}
       FirstLine: 1
       IsSpecialFontUsed: 0
-    - line: "\u0431\u044B\u0442\u044C \u043C\u043E\u0436\u0435\u0442."
+    - line: "\u0431\u044B\u0442\u044C \u043C\u043E\u0436\u0435\u0442,"
       name: 
       FrolanSprite: {fileID: -5699917723795215382, guid: 29c1e82f9b73d904d9b01b54ec5fce71, type: 3}
       OpponentSprite: {fileID: -5699917723795215382, guid: 29c1e82f9b73d904d9b01b54ec5fce71, type: 3}
       FirstLine: 0
       IsSpecialFontUsed: 0
-    - line: "\u042D\u0442\u043E \u0431\u0443\u0434\u0435\u0442 \u043C\u043E\u0438\u043C
-        \u043F\u0430\u0434\u0435\u043D\u0438\u0435\u043C?"
+    - line: "\u044D\u0442\u043E \u0431\u0443\u0434\u0435\u0442 \u043C\u043E\u0438\u043C \u043F\u0430\u0434\u0435\u043D\u0438\u0435\u043C?"
       name: 
       FrolanSprite: {fileID: -5699917723795215382, guid: 29c1e82f9b73d904d9b01b54ec5fce71, type: 3}
       OpponentSprite: {fileID: -5699917723795215382, guid: 29c1e82f9b73d904d9b01b54ec5fce71, type: 3}
-      FirstLine: 1
+      FirstLine: 0
       IsSpecialFontUsed: 0
