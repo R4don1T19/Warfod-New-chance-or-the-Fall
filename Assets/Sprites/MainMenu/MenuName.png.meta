@@ -1,0 +1,249 @@
+fileFormatVersion: 2
+guid: dceccea6f461e5e43b2cda88da331be5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9033938803190300252
+    second: MenuName_0
+  - first:
+      213: -1627649089078079772
+    second: MenuName_1
+  - first:
+      213: 1902106268680103807
+    second: MenuName_2
+  - first:
+      213: 1669959056848998314
+    second: MenuName_3
+  - first:
+      213: 8013347095491822478
+    second: MenuName_4
+  - first:
+      213: -1648181204975125161
+    second: MenuName_5
+  - first:
+      213: -3414068501332748803
+    second: MenuName_6
+  - first:
+      213: -4516050484017874643
+    second: MenuName_7
+  - first:
+      213: -4321616878797025133
+    second: MenuName_8
+  - first:
+      213: -2754556790382818312
+    second: MenuName_9
+  - first:
+      213: -3184557155932862408
+    second: MenuName_10
+  - first:
+      213: -4177697382721121517
+    second: MenuName_11
+  - first:
+      213: 325667472678270174
+    second: MenuName_12
+  - first:
+      213: -5603424932902784471
+    second: MenuName_13
+  - first:
+      213: 7409952218123232682
+    second: MenuName_14
+  - first:
+      213: 4869809966168875497
+    second: MenuName_15
+  - first:
+      213: 4570155938852390029
+    second: MenuName_16
+  - first:
+      213: 7388835217434703987
+    second: MenuName_17
+  - first:
+      213: 1806453130755892991
+    second: MenuName_18
+  - first:
+      213: -65213965450603140
+    second: MenuName_19
+  - first:
+      213: 629973916402266790
+    second: MenuName_20
+  - first:
+      213: -3615326672232829891
+    second: MenuName_21
+  - first:
+      213: -4601419796599213746
+    second: MenuName_22
+  - first:
+      213: -366593002498838340
+    second: MenuName_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MenuName_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 155
+        width: 217
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a18939b58001a280800000000000000
+      internalID: -9033938803190300252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 56c24b4ffcbe5254496afeacfcc54b92
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MenuName_0: -9033938803190300252
+      MenuName_1: -1627649089078079772
+      MenuName_10: -3184557155932862408
+      MenuName_11: -4177697382721121517
+      MenuName_12: 325667472678270174
+      MenuName_13: -5603424932902784471
+      MenuName_14: 7409952218123232682
+      MenuName_15: 4869809966168875497
+      MenuName_16: 4570155938852390029
+      MenuName_17: 7388835217434703987
+      MenuName_18: 1806453130755892991
+      MenuName_19: -65213965450603140
+      MenuName_2: 1902106268680103807
+      MenuName_20: 629973916402266790
+      MenuName_21: -3615326672232829891
+      MenuName_22: -4601419796599213746
+      MenuName_23: -366593002498838340
+      MenuName_24: 534282848
+      MenuName_3: 1669959056848998314
+      MenuName_4: 8013347095491822478
+      MenuName_5: -1648181204975125161
+      MenuName_6: -3414068501332748803
+      MenuName_7: -4516050484017874643
+      MenuName_8: -4321616878797025133
+      MenuName_9: -2754556790382818312
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
