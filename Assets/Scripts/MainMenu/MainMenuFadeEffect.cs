@@ -3,7 +3,7 @@ using UnityEngine.UI;
 using System.Collections;
 public class MainMenuFadeEffect : MonoBehaviour
 {
-    public MainMenuFadeEffect Instance { get; private set; }
+    public static MainMenuFadeEffect Instance { get; private set; }
     [SerializeField] private Image FadeImage;
     private void Awake()
     {
@@ -22,6 +22,8 @@ public class MainMenuFadeEffect : MonoBehaviour
     }
     public IEnumerator FadeEffect(float targetAlfa, float duration)
     {
+        FadeImage.gameObject.SetActive(true);
+
         float startAlfa = FadeImage.color.a;
         float time = 0;
         while (time < duration)
@@ -32,6 +34,10 @@ public class MainMenuFadeEffect : MonoBehaviour
             yield return null;
         }
         FadeImage.color = new Color(0, 0, 0, targetAlfa);
-        FadeImage.gameObject.SetActive(false);
+
+        if (Mathf.Approximately(targetAlfa, 0f))
+        {
+            FadeImage.gameObject.SetActive(false);
+        }
     }
 }
