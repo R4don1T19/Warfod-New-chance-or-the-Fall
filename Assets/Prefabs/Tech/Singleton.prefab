@@ -895,6 +895,8 @@ GameObject:
   - component: {fileID: 7658492747855164897}
   - component: {fileID: 3480355762359095768}
   - component: {fileID: 4513821810343819904}
+  - component: {fileID: 8933413836764082365}
+  - component: {fileID: 5510025548310671348}
   m_Layer: 0
   m_Name: Singleton
   m_TagString: Untagged
@@ -1012,6 +1014,129 @@ MonoBehaviour:
   - {fileID: -7519252616926764995, guid: 513a1152397bcea47950cbef796eff14, type: 3}
   - {fileID: -108011233724583979, guid: 9127ef3531a548b49a17a56e49ca9a38, type: 3}
   - {fileID: -4181906289457810447, guid: 6ea51aff09974fa4389b52cd79cd0f5e, type: 3}
+--- !u!114 &8933413836764082365
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7792412942466879340}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 055684f951403d64f91dc5d035d9dfe2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SoundtrackSingleton
+  musicSource: {fileID: 5510025548310671348}
+  fadeDuration: 1.5
+  musicGroups:
+  - groupName: First Day
+    musicClip: {fileID: 8300000, guid: dff609a777c630c4098bd2d68a9b8db6, type: 3}
+    sceneNames:
+    - FrolansHouseCorridor1
+    - FrolansHouseRoom1
+    - FrolansWorkCorridor1A
+    - FrolansWorkCorridor1B
+    - FrolansWorkOffice1A
+    - FrolansWorkOffice1B
+    - Street1A
+    - Street1B
+--- !u!82 &5510025548310671348
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7792412942466879340}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: dff609a777c630c4098bd2d68a9b8db6, type: 3}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &7933532500757466070
 GameObject:
   m_ObjectHideFlags: 0
