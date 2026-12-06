@@ -14,8 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialoguesGraph
   Nodes:
   - Lines:
-    - line: "\u0424\u0440\u043E\u043B\u0430\u043D \u043E\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u043B\u0441\u044F, \u043F\u044B\u0442\u0430\u044F\u0441\u044C \u043F\u043E\u043D\u044F\u0442\u044C, \u043A\u043E\u0433\u043E \u043E\u043D \u0432\u0441\u0442\u0440\u0435\u0442\u0438\u043B."
-      name: <.>
+    - line: "\u0424\u0440\u043E\u043B\u0430\u043D \u043E\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u043B\u0441\u044F,
+        \u043F\u044B\u0442\u0430\u044F\u0441\u044C \u043F\u043E\u043D\u044F\u0442\u044C,
+        \u043A\u043E\u0433\u043E \u043E\u043D \u0432\u0441\u0442\u0440\u0435\u0442\u0438\u043B."
+      name: 
       FrolanSprite: {fileID: -5991791622712815195, guid: f2a1a9274b2d7bf4bb854c4d7a5c3766, type: 3}
       OpponentSprite: {fileID: -5699917723795215382, guid: 29c1e82f9b73d904d9b01b54ec5fce71, type: 3}
       FirstLine: 1

@@ -15,7 +15,7 @@ MonoBehaviour:
   Nodes:
   - Lines:
     - line: "\u0423\u0431\u043E\u0440\u043A\u0430 \u0437\u0430\u043A\u043E\u043D\u0447\u0435\u043D\u0430."
-      name: <.>
+      name: 
       FrolanSprite: {fileID: -5699917723795215382, guid: 29c1e82f9b73d904d9b01b54ec5fce71, type: 3}
       OpponentSprite: {fileID: -5699917723795215382, guid: 29c1e82f9b73d904d9b01b54ec5fce71, type: 3}
       FirstLine: 1
