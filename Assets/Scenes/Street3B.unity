@@ -2424,6 +2424,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: CutSceneExample 1
       objectReference: {fileID: 0}
+    - target: {fileID: 7780182405234041963, guid: 51dfaf7a0d730624da0a01a6e2830d98, type: 3}
+      propertyPath: TargetAlpha
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7932216308520261539, guid: 51dfaf7a0d730624da0a01a6e2830d98, type: 3}
       propertyPath: m_Name
       value: SceneChangeStep

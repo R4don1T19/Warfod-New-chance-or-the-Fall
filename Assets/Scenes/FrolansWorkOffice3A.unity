@@ -865,7 +865,7 @@ PrefabInstance:
     - target: {fileID: 4034000051680207756, guid: 738defc8773d0e149b51223df2133fd7, type: 3}
       propertyPath: 'newspaper.newspaper.Array.data[2]'
       value: 
-      objectReference: {fileID: 11400000, guid: 328d4ad9b2524a14591d278491c553fe, type: 2}
+      objectReference: {fileID: 11400000, guid: 35d147fb005af1d46ba16d3f3a5a00e2, type: 2}
     - target: {fileID: 4034000051680207756, guid: 738defc8773d0e149b51223df2133fd7, type: 3}
       propertyPath: 'newspaper.newspaper.Array.data[3]'
       value: 
