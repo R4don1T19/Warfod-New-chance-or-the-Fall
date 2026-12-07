@@ -417,7 +417,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5510025548310671348, guid: eb920c29d148ab949be7f44d690a6ac4, type: 3}
       propertyPath: m_Volume
-      value: 0.084
+      value: 0.046
       objectReference: {fileID: 0}
     - target: {fileID: 7454927069197501783, guid: eb920c29d148ab949be7f44d690a6ac4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -466,6 +466,62 @@ PrefabInstance:
     - target: {fileID: 7792412942466879340, guid: eb920c29d148ab949be7f44d690a6ac4, type: 3}
       propertyPath: m_Name
       value: Singleton
+      objectReference: {fileID: 0}
+    - target: {fileID: 8933413836764082365, guid: eb920c29d148ab949be7f44d690a6ac4, type: 3}
+      propertyPath: musicGroups.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8933413836764082365, guid: eb920c29d148ab949be7f44d690a6ac4, type: 3}
+      propertyPath: musicGroups.Array.data[1].groupName
+      value: Second Day
+      objectReference: {fileID: 0}
+    - target: {fileID: 8933413836764082365, guid: eb920c29d148ab949be7f44d690a6ac4, type: 3}
+      propertyPath: musicGroups.Array.data[1].musicClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 2514a3618297f5c48b1debcdd22ceb4e, type: 3}
+    - target: {fileID: 8933413836764082365, guid: eb920c29d148ab949be7f44d690a6ac4, type: 3}
+      propertyPath: musicGroups.Array.data[1].sceneNames.Array.size
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8933413836764082365, guid: eb920c29d148ab949be7f44d690a6ac4, type: 3}
+      propertyPath: 'musicGroups.Array.data[1].sceneNames.Array.data[0]'
+      value: FrolansHouseCorridor2A
+      objectReference: {fileID: 0}
+    - target: {fileID: 8933413836764082365, guid: eb920c29d148ab949be7f44d690a6ac4, type: 3}
+      propertyPath: 'musicGroups.Array.data[1].sceneNames.Array.data[1]'
+      value: FrolansHouseCorridor2B
+      objectReference: {fileID: 0}
+    - target: {fileID: 8933413836764082365, guid: eb920c29d148ab949be7f44d690a6ac4, type: 3}
+      propertyPath: 'musicGroups.Array.data[1].sceneNames.Array.data[2]'
+      value: FrolansHouseRoom2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8933413836764082365, guid: eb920c29d148ab949be7f44d690a6ac4, type: 3}
+      propertyPath: 'musicGroups.Array.data[1].sceneNames.Array.data[3]'
+      value: FrolansWorkCorridor2A
+      objectReference: {fileID: 0}
+    - target: {fileID: 8933413836764082365, guid: eb920c29d148ab949be7f44d690a6ac4, type: 3}
+      propertyPath: 'musicGroups.Array.data[1].sceneNames.Array.data[4]'
+      value: FrolansWorkCorridor2B
+      objectReference: {fileID: 0}
+    - target: {fileID: 8933413836764082365, guid: eb920c29d148ab949be7f44d690a6ac4, type: 3}
+      propertyPath: 'musicGroups.Array.data[1].sceneNames.Array.data[5]'
+      value: FrolansWorkOffice2A
+      objectReference: {fileID: 0}
+    - target: {fileID: 8933413836764082365, guid: eb920c29d148ab949be7f44d690a6ac4, type: 3}
+      propertyPath: 'musicGroups.Array.data[1].sceneNames.Array.data[6]'
+      value: FrolansWorkOffice2B
+      objectReference: {fileID: 0}
+    - target: {fileID: 8933413836764082365, guid: eb920c29d148ab949be7f44d690a6ac4, type: 3}
+      propertyPath: 'musicGroups.Array.data[1].sceneNames.Array.data[7]'
+      value: Street2A
+      objectReference: {fileID: 0}
+    - target: {fileID: 8933413836764082365, guid: eb920c29d148ab949be7f44d690a6ac4, type: 3}
+      propertyPath: 'musicGroups.Array.data[1].sceneNames.Array.data[8]'
+      value: Street2B
+      objectReference: {fileID: 0}
+    - target: {fileID: 8933413836764082365, guid: eb920c29d148ab949be7f44d690a6ac4, type: 3}
+      propertyPath: 'musicGroups.Array.data[1].sceneNames.Array.data[9]'
+      value: Street2C
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
