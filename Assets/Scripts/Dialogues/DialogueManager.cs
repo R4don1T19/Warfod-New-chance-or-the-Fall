@@ -64,12 +64,14 @@ public class DialogueManager : MonoBehaviour
         DialogueBoxUI.SetActive(false);
         IsPlaying = false;
     }
-    public void StartDialogue(DialoguesGraph dialogue) // Нужно изменить метод на корутину(решить мерцание UI-иконки)
+    public void StartDialogue(DialoguesGraph dialogue)
     {
         CameraBehavior.Instance.CameraBindedToDialogue = true;
         PlayerBaseMovement.Instance.enabled = false;
         DialogueBoxUI.SetActive(true);
-        IconsUIEventTrigger.OnChangeIconUI("Dialogue");
+
+        if (NodeCount == 0 && LineCount == 0)
+            IconsUIEventTrigger.OnChangeIconUI("Dialogue");
 
         DialoguesNode Node = dialogue.Nodes[NodeCount];
         DialoguesLine Line = Node.Lines[LineCount];
@@ -80,7 +82,6 @@ public class DialogueManager : MonoBehaviour
 
         bool firstLine = Line.FirstLine;
 
-        // Проверка на принудительную остановку корутины
         if (TypeCoroutine != null)
             StopCoroutine(TypeCoroutine);
         TypeCoroutine = StartCoroutine(TypeTextLine(Line.line, firstLine, Simple));
