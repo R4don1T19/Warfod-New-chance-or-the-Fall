@@ -284,6 +284,10 @@ PrefabInstance:
       propertyPath: LTSd
       value: 
       objectReference: {fileID: 1025795425}
+    - target: {fileID: 5510025548310671348, guid: eb920c29d148ab949be7f44d690a6ac4, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 79edf1cf613315e4694087e843a27c5e, type: 3}
     - target: {fileID: 7454927069197501783, guid: eb920c29d148ab949be7f44d690a6ac4, type: 3}
       propertyPath: m_LocalPosition.x
       value: 8.450668
