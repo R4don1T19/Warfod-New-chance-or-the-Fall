@@ -15,6 +15,7 @@ public class LocationsTransit : MonoBehaviour
     private float WhiteFE = 0f;
     private float FixedTimeForFE = 1f;
     private string FixedScene;
+    private bool _doorIconShown;
     private void Awake()
     {
         if (Instance == null)
@@ -30,6 +31,20 @@ public class LocationsTransit : MonoBehaviour
     }
     private void Update()
     {
+        if (PDD == null) return;
+
+        // Засвет иконки двери, когда игрок в зоне входа
+        if (PDD.readyToEnter && !_doorIconShown)
+        {
+            _doorIconShown = true;
+            IconsUIEventTrigger.OnChangeIconUI(gameObject.name, "Door");
+        }
+        else if (!PDD.readyToEnter && _doorIconShown)
+        {
+            _doorIconShown = false;
+            IconsUIEventTrigger.OnChangeIconUI(gameObject.name, "Empty");
+        }
+
         if (PDD.readyToEnter)
         {
             if (Input.GetKeyDown(KeyCode.E))

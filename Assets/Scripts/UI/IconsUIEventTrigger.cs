@@ -3,10 +3,10 @@ using UnityEngine;
 
 public static class IconsUIEventTrigger
 {
-    public static event Action<string> GetIconUI;
+    public static event Action<string, string> GetIconUI;
 
-    public static void OnChangeIconUI(string icon)
+    public static void OnChangeIconUI(string zoneID, string iconType)
     {
-        GetIconUI?.Invoke(icon);
+        GetIconUI?.Invoke(zoneID, iconType);
     }
 }

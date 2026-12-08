@@ -33,9 +33,8 @@ public class LittleTextSpeechManager : MonoBehaviour
     public IEnumerator StartLTS(LittleTextSpeechGraph LTSlocal, GameObject LTSObject = null, bool isReaction = false)
     {
         textFieldGameObject.SetActive(true);
-        IconsUIEventTrigger.OnChangeIconUI("LTS");
         if (!isReaction)
-        PlayerBaseMovement.Instance.enabled = false;
+            PlayerBaseMovement.Instance.enabled = false;
         try
         {
             foreach (LittleTextSpeechLine node in LTSlocal.Graph)
@@ -53,9 +52,8 @@ public class LittleTextSpeechManager : MonoBehaviour
                 PlayerBaseMovement.Instance.enabled = true;
                 LTSObject.SetActive(false);
             }
-            IconsUIEventTrigger.OnChangeIconUI("Empty");
             textFieldGameObject.SetActive(false);
-            TypeCoroutine = null; //лучше временно убрать(по подсказке
+            TypeCoroutine = null;
         }
     }
 

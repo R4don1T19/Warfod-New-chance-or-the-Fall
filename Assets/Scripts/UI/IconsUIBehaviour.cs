@@ -1,95 +1,72 @@
-using System;
 using System.Collections;
-using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
 
 public class IconsUIBehaviour : MonoBehaviour
 {
-    public static IconsUIBehaviour Instance;
-    public static Action<string> GetUIIcon;
     [SerializeField] private Image image;
+
     [SerializeField] private Sprite DialogueIcon;
     [SerializeField] private Sprite LTSIcon;
-    [SerializeField] private Sprite CutSceneIcon;
+    [SerializeField] private Sprite MinigameIcon;
+    [SerializeField] private Sprite DoorIcon;
     [SerializeField] private Sprite Empty;
-    [SerializeField] private Sprite Button;
+
     private Coroutine CoroutineUI;
-    private void Awake()
-    {
-        if (Instance == null)
-        {
-            Instance = this;
-            IconsUIEventTrigger.GetIconUI -= SetUIIcon;
-            IconsUIEventTrigger.GetIconUI += SetUIIcon;
+    private string _currentIcon = "";
 
-            // Гарантируем, что на старте новой сцены иконка не считает себя "занятой" корутиной
-            CoroutineUI = null;
-            return;
-        }
-        Destroy(gameObject);
-    }
-    private void SetUIIcon(string icon)
+    private void Start()
     {
-        if (this == null || gameObject == null || image == null)
-            return;
-                               
-        if (CoroutineUI != null)
-            return;
+        IconsUIEventTrigger.GetIconUI -= OnIconChanged;
+        IconsUIEventTrigger.GetIconUI += OnIconChanged;
+    }
 
-        switch (icon)
-        {
-            case "Button":
-                CoroutineUI = StartCoroutine(ChangeIcon(Button));
-                break;
-            case "Empty":
-                CoroutineUI = StartCoroutine(ChangeIcon(Empty));
-                break;
-            case "CutScene":
-                CoroutineUI = StartCoroutine(ChangeIcon(CutSceneIcon));
-                break; 
-            case "Dialogue":
-                CoroutineUI = StartCoroutine(ChangeIcon(DialogueIcon));
-                break;
-            case "LTS":
-                CoroutineUI = StartCoroutine(ChangeIcon(LTSIcon));
-                break;
-        }
-    }
-    private IEnumerator ChangeIcon(Sprite icon)
+    private void OnDestroy()
     {
-        float durationTime = 1f;
+        IconsUIEventTrigger.GetIconUI -= OnIconChanged;
+    }
+
+    private void OnIconChanged(string zoneID, string iconType)
+    {
+        // Слушаем только сигналы от нашего менеджера KeyPromptUI
+        if (zoneID != "MainIconUI") return;
+        if (this == null || image == null) return;
+
+        // Если тип иконки не изменился, не запускаем корутину заново (нет мерцания)
+        if (_currentIcon == iconType) return;
+        _currentIcon = iconType;
+
+        if (CoroutineUI != null) StopCoroutine(CoroutineUI);
+        CoroutineUI = StartCoroutine(ChangeIcon(iconType));
+    }
+
+    private IEnumerator ChangeIcon(string iconType)
+    {
+        Sprite targetSprite = null;
+        switch (iconType)
+        {
+            case "Door": targetSprite = DoorIcon; break;
+            case "Dialogue": targetSprite = DialogueIcon; break;
+            case "LTS": targetSprite = LTSIcon; break;
+            case "Minigame": targetSprite = MinigameIcon; break;
+            case "Empty": targetSprite = Empty; break;
+        }
+
+        if (targetSprite == null) yield break;
+
+        float durationTime = 0.2f;
         float currentTime = 0f;
         image.color = new Color(image.color.r, image.color.g, image.color.b, 0f);
-        image.sprite = icon;
+        image.sprite = targetSprite;
 
         while (durationTime > currentTime)
         {
             if (this == null || image == null) yield break;
-
-
             currentTime += Time.deltaTime;
             float alpha = Mathf.Lerp(0f, 1f, currentTime / durationTime);
-
             image.color = new Color(image.color.r, image.color.g, image.color.b, alpha);
-
             yield return null;
         }
         CoroutineUI = null;
-    }    
-    private void OnEnable()
-    {
-        if (Instance == this)
-        {
-            IconsUIEventTrigger.GetIconUI -= SetUIIcon;
-            IconsUIEventTrigger.GetIconUI += SetUIIcon;
-        }
-    }
-    private void OnDisable()
-    {
-        if (Instance == this)
-        {
-            IconsUIEventTrigger.GetIconUI -= SetUIIcon;
-        }
     }
 }

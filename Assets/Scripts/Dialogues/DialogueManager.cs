@@ -70,9 +70,6 @@ public class DialogueManager : MonoBehaviour
         PlayerBaseMovement.Instance.enabled = false;
         DialogueBoxUI.SetActive(true);
 
-        if (NodeCount == 0 && LineCount == 0)
-            IconsUIEventTrigger.OnChangeIconUI("Dialogue");
-
         DialoguesNode Node = dialogue.Nodes[NodeCount];
         DialoguesLine Line = Node.Lines[LineCount];
 
@@ -127,7 +124,6 @@ public class DialogueManager : MonoBehaviour
 
         PlayerBaseMovement.Instance.enabled = true;
         CameraBehavior.Instance.CameraBindedToDialogue = false;
-        IconsUIEventTrigger.OnChangeIconUI("Empty");
         Destroy(objectToDestroy);
     }
 }

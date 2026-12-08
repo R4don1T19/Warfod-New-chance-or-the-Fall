@@ -35,7 +35,7 @@ public class GameplayLock : MonoBehaviour
         if (CameraBehavior.Instance != null) CameraBehavior.Instance.CameraBindedToDialogue = true;
         if (LTSd != null) LTSd.gameObject.SetActive(false);
 
-        IconsUIEventTrigger.OnChangeIconUI("CutScene");
+        FindAnyObjectByType<IconUICutScene>()?.ShowCutsceneIcon(true);
 
         // Выполняем шаги катсцены здесь — в объекте, который НЕ уничтожается при смене сцены!
         foreach (var step in steps)
@@ -57,7 +57,7 @@ public class GameplayLock : MonoBehaviour
         }
 
         IsBusy = false;
-        IconsUIEventTrigger.OnChangeIconUI("Empty");
+        FindAnyObjectByType<IconUICutScene>()?.ShowCutsceneIcon(false);
     }
 
     // Метод для принудительного сброса блокировки (вызовем его перед загрузкой сцены)
