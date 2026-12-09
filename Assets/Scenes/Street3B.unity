@@ -2369,6 +2369,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1499067879}
     - target: {fileID: 1827830467684215274, guid: 51dfaf7a0d730624da0a01a6e2830d98, type: 3}
+      propertyPath: Trigger
+      value: Walk
+      objectReference: {fileID: 0}
+    - target: {fileID: 1827830467684215274, guid: 51dfaf7a0d730624da0a01a6e2830d98, type: 3}
       propertyPath: animator
       value: 
       objectReference: {fileID: 264891854}
@@ -3901,6 +3905,6 @@ SceneRoots:
   - {fileID: 1727239608}
   - {fileID: 1656037070}
   - {fileID: 1787793224}
-  - {fileID: 1624036561083995334}
   - {fileID: 6477834653225453526}
   - {fileID: 1499067879}
+  - {fileID: 1624036561083995334}

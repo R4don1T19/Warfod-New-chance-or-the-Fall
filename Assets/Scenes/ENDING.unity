@@ -336,6 +336,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Singleton
       objectReference: {fileID: 0}
+    - target: {fileID: 8007799730823497371, guid: eb920c29d148ab949be7f44d690a6ac4, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -4181906289457810447, guid: 6ea51aff09974fa4389b52cd79cd0f5e, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
