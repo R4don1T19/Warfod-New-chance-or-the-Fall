@@ -1,0 +1,4 @@
+menu_play	Visit Yairis
+menu_settings	Settings
+menu_exit	Leave Yairis
+menu_language	Сменить язык
