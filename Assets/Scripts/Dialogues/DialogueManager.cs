@@ -42,22 +42,27 @@ public class DialogueManager : MonoBehaviour
         DialogueBoxUI.SetActive(true);
         PreviousSpeakerName = null;
 
-        foreach(DialoguesNode node in dialogue.Nodes)
+        for (int n = 0; n < dialogue.Nodes.Count; n++)
         {
-            foreach(DialoguesLine line in node.Lines)
+            DialoguesNode node = dialogue.Nodes[n];
+            for (int l = 0; l < node.Lines.Count; l++)
             {
+                DialoguesLine line = node.Lines[l];
                 IsPlaying = true;
-                SpeakerName.text = line.name;
+
+                string speaker = GetSpeaker(line);
+                string text = GetText(dialogue, n, l, line);
+
+                SpeakerName.text = speaker;
                 OpponentImage.sprite = line.OpponentSprite;
                 FrolanImage.sprite = line.FrolanSprite;
 
                 if (line.IsSpecialFontUsed)
-                    yield return TypeTextLine(line.line, line.FirstLine, Official);
+                    yield return TypeTextLine(text, line.FirstLine, Official);
                 else
-                    yield return TypeTextLine(line.line, line.FirstLine, Simple);
-                
-                PreviousSpeakerName = line.name;
-                // этот метод как yeild return WaitForSecond, но с постановкой условия
+                    yield return TypeTextLine(text, line.FirstLine, Simple);
+
+                PreviousSpeakerName = speaker;     
                 yield return new WaitUntil(() => Input.GetKeyDown(KeyCode.E));
             }
         }
@@ -73,7 +78,10 @@ public class DialogueManager : MonoBehaviour
         DialoguesNode Node = dialogue.Nodes[NodeCount];
         DialoguesLine Line = Node.Lines[LineCount];
 
-        SpeakerName.text = Line.name;
+        string speaker = GetSpeaker(Line);
+        string text = GetText(dialogue, NodeCount, LineCount, Line);
+
+        SpeakerName.text = speaker;                      // было Line.name
         OpponentImage.sprite = Line.OpponentSprite;
         FrolanImage.sprite = Line.FrolanSprite;
 
@@ -81,10 +89,9 @@ public class DialogueManager : MonoBehaviour
 
         if (TypeCoroutine != null)
             StopCoroutine(TypeCoroutine);
-        TypeCoroutine = StartCoroutine(TypeTextLine(Line.line, firstLine, Simple));
+        TypeCoroutine = StartCoroutine(TypeTextLine(text, firstLine, Simple));   // было Line.line
 
-        // нужно для корутины
-        PreviousSpeakerName = SpeakerName.text;
+        PreviousSpeakerName = speaker;                   // было SpeakerName.text
 
         LineCount++;
         if (LineCount >= Node.Lines.Count)
@@ -114,6 +121,16 @@ public class DialogueManager : MonoBehaviour
         }
 
         TypeCoroutine = null; //лучше временно убрать(по подсказке)
+    }
+    private string GetSpeaker(DialoguesLine line)
+    {
+        string raw = line.name == null ? "" : line.name.Trim();
+        return Loc.Get("name_" + raw, line.name);
+    }
+
+    private string GetText(DialoguesGraph dialogue, int nodeIndex, int lineIndex, DialoguesLine line)
+    {
+        return Loc.Get(dialogue.name + "_" + nodeIndex + "_" + lineIndex, line.line);
     }
     public void EndDialogue(GameObject objectToDestroy)
     {

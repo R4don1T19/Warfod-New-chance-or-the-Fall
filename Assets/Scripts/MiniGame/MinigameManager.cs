@@ -42,9 +42,9 @@ public class MinigameManager : MonoBehaviour
             foreach (MinigameSample news in newspaper.newspaper)
             {
                 UIPaper.sprite = PaperType[(int)news.paperType];
-                header.text = news.header;
-                textField.text = news.text;
-                bottom.text = news.bottom;
+                header.text = Loc.Get(news.name + "_header", news.header);   // было news.header
+                textField.text = Loc.Get(news.name + "_text", news.text);     // было news.text
+                bottom.text = Loc.Get(news.name + "_bottom", news.bottom);   // было news.bottom
 
                 yield return null;
                 yield return new WaitUntil(() => Input.GetKeyDown(KeyCode.E));

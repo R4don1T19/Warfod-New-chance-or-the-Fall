@@ -37,9 +37,13 @@ public class LittleTextSpeechManager : MonoBehaviour
             PlayerBaseMovement.Instance.enabled = false;
         try
         {
+            int index = 0;
             foreach (LittleTextSpeechLine node in LTSlocal.Graph)
             {
-                yield return StartCoroutine(TypeTextLine(node.Speech));
+                string speech = Loc.Get(LTSlocal.name + "_" + index, node.Speech);  
+                index++;                                                
+
+                yield return StartCoroutine(TypeTextLine(speech));   
                 if (isReady == true)
                     yield return new WaitUntil(() => Input.GetKeyDown(KeyCode.E));
             }
