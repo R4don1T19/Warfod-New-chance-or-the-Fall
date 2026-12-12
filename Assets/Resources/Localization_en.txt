@@ -1,4 +1,456 @@
+Awake1_0_0	— The second quarter of the first year since the founding of Warfod.
+Awake1_0_1	Life in Yairis keeps getting harder.
+Awake1_0_2	As a newspaperman, a master of his trade, he notices something that an ordinary person living only for himself cannot.
+Awake1_0_3	But why does everything feel this way?
+Awake1_0_4	— Frolan wonders.
+Awake2_0_0	But then a sore throat woke him up.
+Awake2_0_1	He had forgotten to close the window last night.
+Awake2_0_2	Because of his carelessness, his throat now aches and his room is a mess.
+Awake2_0_3	Looks like I need to tidy up a little.
+ClearRoom1_0_0	Lots of paper lies scattered across the floor.
+ClearRoom1_0_1	Frolan decides to put the whole room in order.
+ClearRoom2_0_0	The cleaning is done.
+ClearRoom2_0_1	Great, now I can leave the house.
+PinOnWall1_0	These are my observations on the situation. Somehow they all ended up falling down.
+PinOnWall1_1	"Residential building destroyed", "Violent killings" and "Robberies". And those are just the headlines on one page.
+PinOnWall1_2	Things are bad. We need to be ready for the worst.
+Mirror1_0	It's a mirror. I should probably put it away.
+Mirror1_1	I remember it once fell flat on its face. Lucky it didn't break.
+GregoriyDoor1_0	Old Georgiy's flat. A new newspaper came out recently, but for some reason he's in no hurry to buy it.
+GregoriyDoor1_1	Maybe he's having money trouble. It seems he still hasn't quit his job, despite his age.
+Kollins1_0_0	Hello, Anatoly and Alexandra Collins.
+Kollins1_0_1	Hello, Frolan. Any news?
+Kollins1_0_2	Same as always, but this week promises to be a calm one.
+Kollins1_0_3	Well, that's good. Let's hope for the best.
+Kollins1_1_0	I hope that's exactly how it turns out.
+Kollins1_1_1	Hurry up already, I'm freezing!
+Kollins1_1_2	Wait a second, don't rush me.
+Kollins1_1_3	Nothing ever changes with those two...
+Candle1_0	I read in the paper about an accident: one of the residents was found dead in a stairwell at night.
+Candle1_1	Rumour has it he simply fell in the dark and broke his neck on the wooden steps.
+Candle1_2	Ever since then I've kept a candle right at the foot of the stairs. God forbid it should happen again in my building.
+UmbrellaHolder1_0	I don't know who did this, but good for them.
+UmbrellaHolder1_1	Judging by the umbrella, it might be the Collins family's doing.
+UmbrellaHolder1_2	I catch myself thinking how lucky I am with my neighbours. Good people, every one of them.
+Citizens1_0_0	Frolan notices two men standing by the wall of a residential building.
+Citizens1_0_1	Coming closer, he saw a crack forming in the wall.
+Citizens1_0_2	Why is this happening? Is the building going to collapse?
+Citizens1_0_3	No, it shouldn't, — the stranger answered uncertainly.
+Citizens1_0_4	But for a crack like that to appear overnight...
+Citizens1_0_5	We need to call the builders, — the man said nervously, — we can't leave it like this.
+Citizens1_0_6	Would you look at that...
+Citizens1_0_7	Frolan immediately remembered that this wasn't the first case of its kind.
+Citizens1_0_8	It isn't only the facades that are crumbling, but the interiors of the buildings too.
+GarbageCan1_0	For the past week they've been dragging their feet with the rubbish collection.
+GarbageCan1_1	I haven't noticed anything about it in the news. Maybe it's just local, temporary difficulties.
+NataliWoords1_0_0	Hello, Frolan!
+NataliWoords1_0_1	Before he had even properly stepped into the corridor, Frolan saw a familiar woman's figure.
+NataliWoords1_0_2	Hello, Natali. How is your son?
+NataliWoords1_0_3	He's working at the plantation. He sends you his deepest thanks, and I want to thank you too!
+NataliWoords1_0_4	Is his life getting better? I'm glad to hear it.
+NataliWoords1_0_5	None of this might have happened without your advice. Now I can work with more peace of mind.
+NataliWoords1_0_6	Once again, thank you so much.
+NataliWoords1_0_7	Take care of yourself and your loved ones, Natali.
+NataliWoords1_0_8	. . .
+NataliWoords1_0_9	Frolan wanted to say something to her, but he walked away, leaving her alone.
+PaintingWork1_0	A painting Natali brought all the way from Puerto. Beautiful mountains under a night sky.
+PaintingWork1_1	It makes me think not so much about the painting as about her. Coming from stable Puerto to troubled Yairis for her son's sake.
+PaintingWork1_2	Perhaps she has no one else, but I consider her a strong woman. A deed worthy of respect in such hard times.
+PaintingWork1_3	I hope she has no regrets.
+FlowerWork1_0	Such a big vase, and just a plain fern.
+FlowerWork1_1	Not the best spot for a plant you can easily find in any forest. A big flower would be better.
+FlowerWork1_2	Although, come to think of it... Maybe I'm mistaken? When was the last time I left the city?
+FlowerWork1_3	. . .
+FlowerWork1_4	Yeah, better not think about that...
+Library1_0	This shelf was meant for books, but I'm a newspaperman, and I keep news here, bound in covers that look like books.
+Library1_1	You could call it a true archive of events in Yairis. There are only a few real books left here.
+Library1_2	I can't say I'm proud of that...
+Library1_3	Besides the usual news, there are rather disturbing accounts of people unlucky enough to meet a robber, a pack of dogs, or even some chance misfortune that killed them.
+Library1_4	All right, time to get to work.
+Library1_5	Fresh articles are already waiting on the chest of drawers.
+WorkStart1_0_0	Well, this is my workplace. The papers I need are already by the chest of drawers.
+WorkStart1_0_1	I need to go through the articles I'll be using in the new issue.
+Lightning_header	Lighting Outages
+Lightning_text	Lighting outages are being observed in most cities of Yairis. We assure you that the problems are temporary. Please do not panic and do not use bonfires or other kinds of open-flame lighting.
+Lightning_bottom	OFFICIAL BULLETIN
+ShadowMarket_header	The Shadow Market
+ShadowMarket_text	The authorities deny reports of growing black-market trade in the eastern districts. According to official data, the prices of bread and butter remain stable. Inspections were carried out in three districts; no violations were found.
+ShadowMarket_bottom	STATEMENT OF THE CITY COUNCIL
+TheFallOfTheCulture_header	Culture Will Fall
+TheFallOfTheCulture_text	A day ago a violation was recorded: an unknown person took down the flag of Yairis from the House of Culture and left a mysterious message on the wall: "CULTURE WILL FALL, AND YOU ARE TO BLAME!" Most likely this is connected with the latest law abolishing public pubs throughout Yairis. Almost all parties except RASKOL consider the law ineffective and even harmful to our culture. According to Chairman Gadamar, pubs hold more opposition than culture, and in hard times the people of Yairis must unite rather than worsen a deadlock.
+TheFallOfTheCulture_bottom	CITY CHRONICLE
+TheWorldIsRumbling_header	The World
+TheWorldIsRumbling_text	The western part of the continent is suffering active discord and division. The number of states close to collapse has passed five. Meanwhile, the Northern Union is making progress: Bromningston, a state rich in land, has joined the Northern Union.
+CultureFalling_0	Opposition in the pubs? It can't be.
+CultureFalling_1	There isn't a single pub in my district, so I don't know whether it's true or not.
+CultureFalling_2	Still, I think it's something else: the pubs may have rejected the administrative agreements that dictated the terms on which such places could exist.
+CultureFalling_3	I'll never know exactly what was in them, but I imagine it wasn't easy for those places to choose one side.
+ShadowMarket1_0	The black market is thriving, and against that backdrop, talk of stability sounds absurd...
+ShadowMarket1_1	Yairis is truly unstable, but the main thing is that it isn't close to collapse.
+WorkStart2_0_0	I've gone through the leads.
+WorkStart2_0_1	Now there's only the easy part left.
+EndOfWork1_0_0	Work is done.
+EndOfWork1_0_1	Now I can go home.
+Letter1_0	A letter on the floor by Natali's office?
+Letter1_1	She was probably in too much of a hurry and forgot it. I'll take it with me.
+Letter1_2	As soon as I see her, I'll give her the letter.
+DolasWarfod1_0_0	Frolan notices a man standing by the broken wall and decides to approach him.
+DolasWarfod2_0_0	Looks like there's more to this wall than meets the eye, huh?
+DolasWarfod2_0_1	. . .
+DolasWarfod2_0_2	Did this wall crack recently?
+DolasWarfod2_0_3	Yes, just this morning. The residents noticed it, and so did I, passing by.
+DolasWarfod2_0_4	The stranger turned away and went on examining the crack in the wall.
+DolasWarfod2_1_0	Really? I didn't think things were this bad here, — he replies, missing the point, and turns back to the crack in the wall.
+DolasWarfod2_1_1	Seems like things could be better.
+DolasWarfod2_1_2	. . .
+DolasWarfod2_1_3	What did you mean by that?
+DolasWarfod2_1_4	If you're from the newspaper office, don't you know what happened to the Twelfth Plantation?
+DolasWarfod2_1_5	The stranger seems to realise he asked the wrong question and tries to change the subject.
+DolasWarfod2_1_6	But Frolan suspected that this man did not have the best of intentions.
+DolasWarfod2_1_7	Good day to you, I have to go, — Frolan says hurriedly.
+DolasWarfod3_0_0	Frolan stopped, trying to work out who he had just met.
+DolasWarfod3_0_1	Who was that? What happened to the plantation?
+Awake4_0_0	So much on my mind, and work is waiting for me today.
+Awake4_0_1	His attention was immediately caught by a page lying right on the floor near the bed.
+Bed1_0	That encounter with the stranger in the hat: he didn't mention the Twelfth Plantation by chance.
+Bed1_1	The very next day I saw in my drafts that the Twelfth Plantation really had been sold to Puerto, a neighbouring country we're on bad terms with.
+Bed1_2	Who was he, and how could he have known about it?
+PinOnWallLeft1_0	I kept one story only because it concerns my neighbours, the Collinses.
+PinOnWallLeft1_1	There's been a cave-in where Mr. Collins works, at the mine in the east.
+PinOnWallLeft1_2	All the news says is that six groups of miners are trapped. I don't know which one Collins is in.
+PinOnWallLeft1_3	All I can do is pray and hope for the best.
+PinOnWall2_0	If you described what happened in headlines, it's the beginning of something enormous.
+PinOnWall2_1	And Yairis is surely in the worst position in its history. Puerto has turned its back on us for good, and the government refuses to acknowledge the situation or the people slowly drowning in misery.
+PinOnWall2_2	But the most troubling thing is the rise of a new state, Warfod, which keeps expanding without pause, straight in our direction.
+PinOnWall2_3	What happens next is a good question.
+Mirror2_0	It fell after all.
+Mirror2_1	It happened while I was away: the peg couldn't hold on the wall and came down along with the mirror.
+Mirror2_2	Looks like I didn't take my chance. I let it slip. Now I've no mirror.
+Corridor1_0	I can see our corridor looks less and less like the stairwell I'm used to.
+Corridor1_1	Scraps of paper, bags of rubbish, scratched wallpaper, and even the doors are damaged.
+Corridor1_2	It looks bad. Only the candle keeps burning.
+Cell1_0	The lamp that cost so much effort to get installed here is starting to flicker.
+Cell1_1	The question isn't how to fix it, but how much longer the expensive bulbs will last before they burn out.
+Georgiy1_0_0	Frolan notices a familiar figure: old Georgiy.
+Georgiy1_0_1	He decides to approach him.
+Georgiy1_0_2	Hello, Frolan. Got any new papers?
+Georgiy1_0_3	Hello. A new one comes out today, in fact.
+Georgiy1_0_4	I'll drop by after work. Expect me sometime in the evening.
+Georgiy1_0_5	Excellent, I'll be waiting for you, my boy.
+Window2_0	This tenant really has no luck. What a crack!
+Window2_1	To break like that in such a short time is unbelievable!
+Window2_2	But it seems several tenants have already left the building. I'm sure no one lives behind this window anymore.
+Natali1_0_0	Frolan knocks on the door of Natali's office. A few knocks.
+Natali2_0_0	But nothing happens in response.
+Natali2_0_1	The door is locked. It seems no one is there.
+Natali2_0_2	The letter will stay with me a while longer.
+TheSaleOfTheTwelfthPlantation1_header	The Deal
+TheSaleOfTheTwelfthPlantation1_text	The Venat City Council has transferred the lands of the Twelfth Plantation to the neighbouring state of Puerto. The deal has been called profitable: the funds will go towards repairing roads and dams. The plantation workers will keep their jobs for five years.
+TheSaleOfTheTwelfthPlantation1_bottom	OFFICIAL BULLETIN
+TheSell1_0	I can't believe it. That's the plantation where Natali's son works...
+TheSell1_1	Venat is just about the most closed city in Yairis. What will happen to it?
+TheSell1_2	I have this letter with me. Maybe he wanted to warn her in advance?
+Warfod_header	Warfod
+Warfod_text	In the west of the continent, a new state called Warfod is forming on the site of an insignificant port. As it expands, it is becoming an important hub for developing trade with Baylor and the western countries. Countries on the verge of collapse are already showing interest in Warfod, while Yairis believes that within ten years Warfod will be the most valuable player among the western countries.
+AutonomousPort_header	A Port Among Ruins
+AutonomousPort_text	Word has it there is an autonomous port in the western part of the continent. Details are unknown, but new and far more advanced trade routes are rapidly appearing between the poor western region and the Northern Union.
+Illegitimacy_header	Mandate
+Illegitimacy_text	The term of the Yairis City Council expired fourteen months ago. No new elections have been called. The council's decisions are signed by a chairman who holds no mandate.
+Illegitimacy_bottom	OFFICIAL BULLETIN
+Illegitimacy1_0	Fourteen months. And all that time my column called it a temporary administration.
+Illegitimacy1_1	The RASKOL people have said more than once that the government is illegitimate. Though they're all but killing each other themselves.
+WorkOut1_0	On one of the neighbouring doors I see a "Vacant" sign and packed belongings.
+WorkOut1_1	I don't know who worked here before, but their things are already packed. Has the owner been told about this?
+Paranoya1_0_0	Frolan feels a chill run down his spine.
+Paranoya1_0_1	Something feels wrong.
+Garbage1_0	How could anyone knock over such a big bin?
+Garbage1_1	There's a lot of rubbish in it, and now it's strewn all over the floor.
+Garbage1_2	Is this how people vent their anger and discontent? Hard to say.
+WindowOutside1_0	It looks like this happened very recently. The window was intact this morning.
+WindowOutside1_1	I can't tell whether it was caused by the crack in the wall or someone smashed the window on purpose.
+WindowOutside1_2	I see an overturned rubbish bin nearby. Looks like looters move in as soon as a tenant leaves home.
+Outside1_0	Seems I'm already getting used to this sort of thing.
+Outside1_1	Besides the crumbling walls, the street lamps have started to flicker and go out.
+Outside1_2	I probably don't need to say that no one will replace expensive lamps at a time like this. So we'll be switching to candles.
+GeorgiyCorridor1_0_0	Entering the stairwell, Frolan saw Georgiy waiting for him.
+GeorgiyCorridor1_0_1	I tidied up a bit while you were gone. Cleaner now, isn't it?
+GeorgiyCorridor1_0_2	Here's your paper. I should warn you, though, the price has gone up again. It's 29 coins now.
+GeorgiyCorridor1_0_3	Georgiy couldn't contain himself.
+GeorgiyCorridor1_0_4	Oh, come on. Give me a minute, I'll look for more coins in my pockets.
+GeorgiyCorridor1_0_5	While the old man rummages through his pockets, Frolan hears someone enter the stairwell.
+GeorgiyCorridor1_1_0_0	It can't be. Did I imagine it?
+GeorgiyCorridor1_1_0_1	While waiting for Georgiy to pay, he went outside, where the nameless man had just gone.
+WarfodEncounter1_0_0	Hello, newspaperman.
+WarfodEncounter1_0_1	We've met before.
+WarfodEncounter1_0_2	What happens next?
+WarfodEncounter1_0_3	The stranger does not take his eyes off Frolan.
+WarfodEncounter1_0_4	You know Yairis doesn't have long. What will come after the worst outcome?
+WarfodEncounter1_0_5	Frolan asks them to explain, calmly looking over each of them.
+WarfodEncounter1_0_6	Who are you people?
+WarfodEncounter1_0_7	How do you know about the Twelfth Plantation, and why are you following me?
+WarfodEncounter1_0_8	But his questions go unanswered. The same man who met him recently tries to start a conversation.
+WarfodEncounter1_0_9	Frolan, that's your name, isn't it?
+WarfodEncounter1_0_10	It doesn't matter who we are or how we know such things. We need help that will benefit everyone.
+WarfodEncounter1_0_11	We came for you because we know you suit this role better than anyone.
+WarfodEncounter1_0_12	Suddenly he turns and points towards the wall that began to crumble yesterday. And he speaks of things he has known for a long time.
+WarfodEncounter1_0_13	Seems no one's going to repair that wall, eh?
+WarfodEncounter1_0_14	But isn't it something special when a government makes life harder for ordinary citizens and literally terrorises its own people?
+WarfodEncounter1_0_15	He speaks the truth, bitter and cruel. Frolan knows his situation is worse than ever; no one needs to point it out to him.
+WarfodEncounter1_0_16	A meeting like this, at a moment like this, may not be without reason.
+WarfodEncounter1_0_17	And the appearance of such people may give Frolan the chance to start acting. The only question is: who are they all?
+WarfodEncounter1_0_18	What do you want from me?
+WarfodEncounter1_0_19	At these words, a second stranger came up to him.
+WarfodEncounter2_0_0	The man who approached held out a sealed bundle of papers with something written on it.
+WarfodEncounter2_0_1	Inside are plans and some details on what needs to be covered in the newspapers.
+WarfodEncounter2_0_2	Your task is simple: report only the truth. Real events must be reported.
+WarfodEncounter2_0_3	Holding the rather bulky material in his hand, Frolan at once asked what would come afterwards.
+WarfodEncounter2_0_4	And what do I get in return?
+WarfodEncounter2_0_5	Everything will change soon.
+WarfodEncounter2_0_6	Once and for all.
+WarfodEncounter2_0_7	And you will help us do it.
+WarfodEncounter2_0_8	With that, the three of them left him alone with the assignment.
+WarfodEncounter3_0_0	Looks like everything has changed right in my hands.
+WarfodEncounter3_0_1	Frolan couldn't wait to open the bundle.
+Awake3_0_0	Another day lived through in Yairis.
+Awake3_0_1	This time the morning was surprisingly calm.
+Awake3_0_2	Until Frolan got out of bed.
+GarbageOnFloor1_0	I last cleaned up the day before yesterday.
+GarbageOnFloor1_1	All sorts of information lies scattered on the floor, including what I got from those strangers.
+GarbageOnFloor1_2	From it I learned a lot of missing facts that weren't in what I had to begin with.
+GarbageOnFloor1_3	I'm getting so much information, and all of it is worse than before.
+PinOnWallLast1_0	It's getting hard for me to find any common thread in all this.
+PinOnWallLast1_1	Sometimes I regret accepting their terms, but the desire hasn't died yet: I have to see it through.
+PinOnWallLast1_2	My professional instinct tells me the end of all this is coming soon.
+PoorRoom1_0	I can clearly see the wallpaper peeling off the wall.
+PoorRoom1_1	It happened a long time ago, but I've no money to put up new paper.
+PoorRoom1_2	But I suspect that even if I had it, I wouldn't find any. Almost all of Yairis's market and trade are living out their last weeks.
+GregoriyDoor2_0	I haven't seen the old man for more than a week.
+GregoriyDoor2_1	I can only guess what happened to him...
+GregoriyDoor2_2	...
+GregoriyDoor2_3	Without you, our shelter is no longer a shelter.
+CollinsDoor1_0	After her husband went missing, Alexandra only left the flat to search for him.
+CollinsDoor1_1	She rushed from one office to another, to special help points, but never found anything out.
+CollinsDoor1_2	Anatoly Collins, missing without a trace. All I can do is pray for you.
+This_is_End1_0	Writing on the wall that my neighbours could hardly have left. A very sad message.
+This_is_End1_1	"This is the end." Sometimes it seems to me we're heading towards our inevitable end. And nothing will ever be the same.
+This_is_End1_2	I try not to think about such things, but sometimes it's simply impossible...
+This_is_End1_3	The city is dying, which means the life of each of its cells is nearing its inevitable end.
+Corridor2_0	Our stairwell has been abandoned to oblivion. It's no longer a shelter for the people who live here.
+Corridor2_1	Even those whose job is to look after this building have stopped doing it.
+Corridor2_2	If people have a chance to leave, they shouldn't miss it, and shouldn't leave their loved ones behind.
+Corridor2_3	I can see my life slowly fading away in this building and this city.
+GarbageOutside1_0	A lot of unusual rubbish has started appearing in the street: clothes torn to shreds, bits of furniture fittings and everyday things.
+GarbageOutside1_1	My guess as to why: looters and robbers have grown bolder, throwing whatever they can't sell right out under the windows.
+GarbageOutside1_2	The appearance of such people no longer surprises me.
+WindowBroken1_0	Most of the windows in the residential buildings are broken. It looks truly frightening.
+WindowBroken1_1	And in some of them I can see ropes. Apparently uninvited guests with less than good intentions climbed in.
+Robbers1_0	A group of people is gathering by a window. You can see they're getting ready to smash it.
+Robbers1_1	They're all wearing hoods and hiding their faces.
+Robbers1_2	I need to get past them quickly.
+BurningGarbage1_0	Those two managed to set a pile of rubbish alight right in the rain...
+BurningGarbage1_1	In the pile I see paintings, patterned towels and dressing gowns.
+BurningGarbage1_2	I don't know whether the things are stolen, but for them to light a bonfire in the streets of Yairis is astonishing. Though not anymore.
+NataliWoords2_0_0	Waiting by the door was someone Frolan knew: Natali.
+NataliWoords2_0_1	Frolan, what happened at the plantation? Is it true?
+NataliWoords2_0_2	Her question threw him, but then he remembered that her son works at the Twelfth Plantation.
+NataliWoords2_0_3	Yes, the plantation was sold for profit.
+NataliWoords2_0_4	Before he could think about what exactly she was asking him, he heard some very painful words.
+NataliWoords2_0_5	It can't be! N-O-O-O!
+NataliWoords3_0_0	What happened? Natali?
+NataliWoords3_0_1	His attempts to open the door came to nothing. Now and then, through the cracks, he hears the crying of a woman whose heart he accidentally broke.
+NataliWoords3_0_2	. . .
+NataliWoords3_0_3	I still have her letter with me.
+GraffitiOnWall1_0	I had barely walked in when I saw huge writing across the whole wall.
+GraffitiOnWall1_1	"This is all because of you!" Someone is clearly accusing our office of having a hand in the sharp decline of life in Yairis.
+GraffitiOnWall1_2	How do I tell whoever wrote this... I'd like to understand the whole truth myself.
+BrokenFlower1_0	They've stolen Natali's painting, and smashed the big vase with the fern too...
+BrokenFlower1_1	I'm not surprised at what people can become when times turn hard.
+WorkStart3_0_0	I need to find out what happened to the Twelfth Plantation, and quickly.
+WorkStart3_0_1	Maybe I'll learn something new from the sources the strangers gave me.
+PoliticalPartyTerror1_header	Extermination
+PoliticalPartyTerror1_text	Three days ago the headquarters of the centrist party LAST LIGHT was attacked. Fourteen members of the party and one attacker were found dead. Among those killed were the married couple who led the party; they leave behind a child whose fate is still unknown. Of all the parties, only DAWN has expressed regret over what happened. But just today the RASKOL party claimed responsibility, calling it a pre-emptive strike. The authorities have not yet given an official response, but sanctions against RASKOL are known to be in preparation.
+PoliticalPartyTerror1_bottom	NOT FOR PUBLICATION OUTSIDE YAIRIS
+Extermination_0	Can a state really develop when people are ready to kill each other to grab an imaginary scrap of power?
+Extermination_1	They have proved it once again. Whatever these parties intend, the only thing that matters to them is whether their rivals exist.
+Extermination_2	And this time the scale is staggering: almost all of Last Light has been killed. Only one of the leadership remains, and the son of the couple who led it.
+Extermination_3	. . .
+Extermination_4	I'd like to think about something else, but these leads simply stagger me.
+TheSellOfThePlantation_header	Inevitability
+TheSellOfThePlantation_text	The former head of the city of Venat, who sold the lands of the Twelfth Plantation to Puerto, has been attacked for the third time. The reason: a crop crisis and the deaths of 105 people. His whereabouts are not being disclosed.
+TheSellOfThePlantation_bottom	THE PEOPLE OF VENAT DEMAND JUSTICE
+TheSell2_0	A hundred and five people. In my column it's a single number.
+TheSell2_1	I'm afraid Natali's son may be among them.
+Unknown_1_header	The Unknowns
+Unknown_1_text	Reports have begun arriving from the western border about the presence of nameless troops. Conversations with them were always pleasant, and their commanders polite. To every question they replied that they were on a mission of special importance; attempts to identify them led nowhere. The authorities have given no official response, while RASKOL accuses the government of colluding with Puerto. Expressing extreme discontent, the centrists of DAWN also accuse it of collusion, but do not attribute the unknowns to any nationality.
+Unknown_0	This is all turning out far too conveniently for Warfod.
+Unknown_1	But I have no choice but to play by their rules.
+Target_header	Target
+Target_text	Of the seven newspapers in Yairis, three are still being published. The rest have been shut down by inspections and fines. The remaining editorial offices are advised to have their issues approved in advance.
+Target_bottom	INFORMATION FROM INTERNAL SOURCES
+RolandMeeting1_0_0	At the door to his stairwell he sees a young man with a child. They are clearly waiting for someone.
+RolandMeeting1_0_1	Do you need something? I can open the front door.
+RolandMeeting1_0_2	At once the adult turns and walks up to Frolan.
+RolandMeeting2_0_0	Please, let us in.
+RolandMeeting2_0_1	We're being followed. We need to hide before they find us.
+RolandMeeting2_0_2	As is his way, Frolan acts cautiously.
+RolandMeeting2_1_0	Who are you running from? Have the looters gone that far?
+RolandMeeting2_1_1	You may not know it, but I'm a politician, and a killer has been hired to get me. Please, let us in!
+RolandMeeting2_1_2	Frolan immediately remembered the feud between RASKOL and LAST LIGHT.
+RolandMeeting2_1_3	Are you from Last Light? One of the survivors of that attack?
+RolandMeeting2_1_4	Yes, it's me, Roland. Please let me in, I'll explain everything later.
+RolandMeeting2_1_5	He hurried to open the door for them and shut it behind him at once.
+RolandAtHome1_0_0	Frolan had completely forgotten how small his flat really was.
+RolandAtHome1_0_1	Please forgive my humble little room. We'll find a way out of this situation.
+RolandAtHome1_0_2	But no one paid him any attention.
+RolandAtHome1_0_3	Roland was looking over all the notes hanging on the wall and didn't hear Frolan.
+HonoriusAtHome1_0_0	The child who came here with Roland has already settled on Frolan's bed.
+HonoriusAtHome1_0_1	How are you? Maybe you need a bite to eat?
+HonoriusAtHome1_0_2	. . .
+HonoriusAtHome1_0_3	Maybe I could give you something to read? Look, I have a few books.
+HonoriusAtHome1_0_4	Picking at random, he took up a book about a knight.
+HonoriusAtHome1_0_5	Look, there's a knight on the cover. You'll like it.
+HonoriusAtHome1_0_6	Though reading a book is probably the last thing he wants to do.
+HonoriusAtHome1_0_7	But the child took the book and began studying the cover.
+HonoriusAtHome1_0_8	The image of the knight fascinated him.
+HonoriusAtHome1_0_9	What's your name?
+HonoriusAtHome1_0_10	Honorius.
+HonoriusAtHome1_0_11	Honorius? What a splendid name for a knight.
+HonoriusAtHome1_0_12	Hearing this, Honorius smiled and went back to the book.
+RolandAtHome2_0_0	Is all this your work?
+RolandAtHome2_0_1	Roland examines every corner of the page of notes and newspaper clippings, paying no attention to the general disorder in the room.
+RolandAtHome2_0_2	Yes, these are all my observations. What's more, I work at a newspaper office and know a bit more than what you see here.
+RolandAtHome2_0_3	Please don't mind it. You should rest.
+RolandAtHome2_0_4	But Roland ignores his words and only says something to Frolan.
+RolandAtHome2_0_5	They weren't wrong about you...
+RolandAtHome2_0_6	He immediately turned to Frolan to say something important.
+RolandAtHome2_0_7	There's something important I should have told you before I even came in.
+RolandAtHome2_0_8	You see, long before the attack, an influential group contacted our party. They were advancing the interests of a certain state, and it was far from Puerto.
+RolandAtHome2_0_9	Working with them was productive, but we never asked who they were or why they were doing all this.
+RolandAtHome2_0_10	We realised too late that we were dealing with people RASKOL didn't like, and so what happened, happened.
+RolandAtHome2_0_11	I was working for the interests of Warfod. It's not the first time you've heard that name.
+RolandAtHome2_0_12	And you're working for them too, even if they didn't introduce themselves.
+RolandAtHome2_0_13	Frolan listened to Roland attentively, without interrupting.
+RolandAtHome2_0_14	So Warfod already has a deep hold on Yairis? Is it because of them that all this horror is happening here?
+RolandAtHome2_0_15	No, it's not that simple. Yairis is drowning in misery through its own fault.
+RolandAtHome2_0_16	But Warfod isn't doing this for nothing. Severo was dying in just the same way, and then became part of it.
+RolandAtHome2_0_17	Most likely the same fate awaits us.
+RolandAtHome2_0_18	Everything is heading that way.
+RolandAtHome2_0_19	. . .
+RolandAtHome2_0_20	Frolan had had his suspicions about Warfod, but he never thought Warfod had become part of his life in Yairis.
+RolandAtHome2_0_21	Then he grew curious what else the Unknowns from Warfod had said.
+RolandAtHome2_0_22	What did they tell you about me? And what are you planning to do next?
+RolandAtHome2_0_23	In return for my work, they offered to let me move there. To work and live there.
+RolandAtHome2_0_24	There's nothing else left to do. I want to leave Yairis and go somewhere more stable.
+RolandAtHome2_0_25	As for you: they pointed me to your house and told me to give you their regards.
+RolandAtHome2_0_26	They said you'd let us in to wait out the danger. But you did it without hearing any of that.
+RolandAtHome2_0_27	I'm immensely grateful to you. You saved our lives.
+RolandAtHome2_0_28	Get a good rest, and don't go outside unless you have to.
+RolandAtHome2_0_29	Roland's words confirmed many existing guesses and gave rise to new ones.
+RolandAtHome2_0_30	There'll be plenty to think about tonight.
+Awake5_0_0	Frolan woke up sitting on the floor.
+Awake5_0_1	Honorius had taken his usual sleeping place.
+Awake5_0_2	Roland, the third occupant, is also sleeping on the floor, but he woke long ago and is reading the notes on the wall.
+Awake5_0_3	It took Frolan only a second to remember exactly what he had to do.
+Awake5_0_4	I need to deliver Natali's letter.
+RolandAtHome3_0_0	How are you? Aren't you worn out, giving up your bed to Honorius?
+RolandAtHome3_0_1	No, everything's fine.
+RolandAtHome3_0_2	What matters is that it's easier for the child.
+RolandAtHome3_0_3	Frolan remembered that Honorius had lost both his parents in that massacre.
+RolandAtHome3_0_4	You're going to Warfod, aren't you? What do you plan to do there?
+RolandAtHome3_0_5	Roland looked at Frolan, and then at Honorius lying there.
+RolandAtHome3_0_6	I don't think Yairis will recover enough for me to come back. I'll stay in Warfod and live there.
+RolandAtHome3_0_7	The other question is what to do about Honorius. He's my best friend's son.
+RolandAtHome3_0_8	His last request was that I look after his son. I never had a brother or a sister to take care of.
+RolandAtHome3_0_9	To be honest, I hadn't thought about it at all.
+RolandAtHome3_0_10	But it's still better than staying here.
+RolandAtHome3_0_11	Having finished his answer, Roland asked Frolan:
+RolandAtHome3_0_12	Aren't you planning to go to Warfod? You've done so much for them. I'm sure they'll want to take you with them.
+RolandAtHome3_0_13	Frolan had thought about this for a long time, and he already knows what he will tell Roland.
+RolandAtHome3_0_14	I think I'll go with you, but there's one thing I need to finish first.
+RolandAtHome3_0_15	That'll be great. Get it done as soon as you can.
+RolandAtHome3_0_16	Yes, I'll try.
+HonoriusAtHome2_0_0	Something tells me you have a great future ahead of you, lad.
+HonoriusAtHome2_0_1	Maybe you'll become a new knight?
+HonoriusSleeps1_0	Honorius is asleep, holding tight to the book I gave him yesterday.
+HonoriusSleeps1_1	Since then he hasn't left the room once, and that's for the best.
+HonoriusSleeps1_2	Roland doesn't know how much longer they'll need to stay here before they're picked up.
+DolasLastEncounter1_0_0	Frolan hadn't even gone the length of a street when he heard a familiar voice behind him.
+DolasLastEncounter1_0_1	You shouldn't go there.
+DolasLastEncounter2_0_0	Have you come for Roland and Honorius? They're at my place.
+DolasLastEncounter2_0_1	Frolan notices that the man in the top hat is standing completely alone.
+DolasLastEncounter2_0_2	Not only for them. Warfod has come to give you your due.
+DolasLastEncounter2_0_3	Only, where you're headed, the people waiting won't be the most grateful.
+DolasLastEncounter2_0_4	But he doesn't understand what the man is talking about.
+DolasLastEncounter2_0_5	Who's waiting for me? Why won't you just say it?
+DolasLastEncounter2_0_6	I need to finish what I started, and that's no longer any concern of yours or Warfod's.
+DolasLastEncounter2_0_7	And that is the problem.
+DolasLastEncounter3_0_0	Yairis still has a hold on you.
+DolasLastEncounter3_0_1	Even though it is slowly sinking, dragging the most talented and honest people down with it.
+DolasLastEncounter3_0_2	I want to tell you that you must do what is right. As if the truth stands behind it.
+DolasLastEncounter3_0_3	And we showed it to you.
+DolasLastEncounter3_0_4	Frolan looks down.
+DolasLastEncounter3_0_5	In his hands is that very letter, in which Natali's son warns his mother of the danger.
+DolasLastEncounter3_0_6	And he had kept the letter for himself. He took away her last chance to leave Yairis.
+DolasLastEncounter3_0_7	. . .
+DolasLastEncounter4_0_0	We need to get Roland and Honorius out. It isn't safe for them to stay here any longer.
+DolasLastEncounter4_0_1	Receiving no answer, the Unknown notices the letter in Frolan's hands.
+DolasLastEncounter4_0_2	Just know that your actions saved those two. That should be the highest goal now.
+DolasLastEncounter4_0_3	Hearing this, Frolan raised his head towards the building where he worked,
+DolasLastEncounter4_0_4	where he was supposed to find Natali.
+DolasLastEncounter4_0_5	All right.
+DolasLastEncounter4_0_6	We need to leave Yairis.
+DolasLastEncounter4_0_7	I'll be waiting for you here.
+ENDING1_0_0	A couple of hours later, Roland and Honorius were met beyond the borders of Yairis.
+ENDING1_0_1	As they were promised, they will now become part of Warfod.
+ENDING1_0_2	There will be no more assassination attempts, no more instability, and no more fear of the future at all.
+ENDING1_0_3	Honorius will start life anew. Perhaps he even knows what it will be like now.
+ENDING1_0_4	And Roland will be grateful to Warfod for saving his life.
+ENDING1_0_5	And what about me?
+ENDING2_0_0	And I went after them.
+ENDING2_0_1	With regrets and an undelivered letter.
+ENDING2_0_2	And a reminder of what life costs.
+ENDING2_0_3	But even so, I did take the great chance
+ENDING2_0_4	that Warfod handed me.
+ENDING3_0_0	Or,
+ENDING3_0_1	perhaps,
+ENDING3_0_2	this will be my downfall?
+Painting1_0	This is a painting of early snowdrops.
+Painting1_1	I got it a very long time ago, when I was a teenager.
+Painting1_2	It's very beautiful. I like these snowdrops: they make me want to take a deep breath and forget for a while about the endless daily grind.
+name_Александра Коллин	Alexandra Collins
+name_Анатолий Коллин	Anatoly Collins
+name_Георгий	Georgiy
+name_Мужчина А	Man A
+name_Мужчина Б	Man B
+name_Натали	Natali
+name_Натали Вудс	Natali Woods
+name_Неизвестный	Unknown
+name_Неизвестный Б	Unknown B
+name_Неизвестный В	Unknown C
+name_Ребенок	Child
+name_Роланд	Roland
+name_Фролан	Frolan
+name_Хонориус	Honorius
 menu_play	Visit Yairis
-menu_settings	Settings
+menu_settings	Change Language
 menu_exit	Leave Yairis
-menu_language	Сменить язык
+NataliWoords2_1_0_0	Waiting by the door was someone Frolan knew: Natali.
+NataliWoords2_1_0_1	Frolan, what happened at the plantation? Is it true?
+NataliWoords2_1_0_2	Her question threw him, but then he remembered that her son works at the Twelfth Plantation.
+NataliWoords2_1_0_3	Yes, the plantation was sold for profit.
+NataliWoords2_1_0_4	Before he could think about what exactly she was asking him, he heard some very painful words.
+NataliWoords2_1_0_5	It can't be! N-O-O-O!
+NataliWoords3_1_0_0	What happened? Natali?
+NataliWoords3_1_0_1	His attempts to open the door came to nothing. Now and then, through the cracks, he hears the crying of a woman whose heart he accidentally broke.
+NataliWoords3_1_0_2	. . .
+NataliWoords3_1_0_3	I still have her letter with me.
+WorkStart3_1_0_0	I need to find out what happened to the Twelfth Plantation, and quickly.
+WorkStart3_1_0_1	Maybe I'll learn something new from the sources the strangers gave me.
+This is End1_0	Writing on the wall that my neighbours could hardly have left. A very sad message.
+This is End1_1	"This is the end." Sometimes it seems to me we're heading towards our inevitable end. And nothing will ever be the same.
+This is End1_2	I try not to think about such things, but sometimes it's simply impossible...
+This is End1_3	The city is dying, which means the life of each of its cells is nearing its inevitable end.
+GeorgiyCorridor1 1_0_0	It can't be. Did I imagine it?
+GeorgiyCorridor1 1_0_1	While waiting for Georgiy to pay, he went outside, where the nameless man had just gone.
+Unknown_header	The Unknowns
+Unknown_text	Reports have begun arriving from the western border about the presence of nameless troops. Conversations with them were always pleasant, and their commanders polite. To every question they replied that they were on a mission of special importance; attempts to identify them led nowhere. The authorities have given no official response, while RASKOL accuses the government of colluding with Puerto. Expressing extreme discontent, the centrists of DAWN also accuse it of collusion, but do not attribute the unknowns to any nationality.
