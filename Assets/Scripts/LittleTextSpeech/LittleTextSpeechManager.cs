@@ -67,6 +67,7 @@ public class LittleTextSpeechManager : MonoBehaviour
         foreach (char c in line)
         {
             textField.text += c;
+            TypingSfx.Tick(c);
             yield return new WaitForSeconds(0.03f);
         }
         isReady = true;

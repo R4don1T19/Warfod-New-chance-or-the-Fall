@@ -117,6 +117,7 @@ public class DialogueManager : MonoBehaviour
         foreach (char c in line)
         {
             SpeakerSpeech.text += c;
+            TypingSfx.Tick(c);
             yield return new WaitForSeconds(0.03f);
         }
 
