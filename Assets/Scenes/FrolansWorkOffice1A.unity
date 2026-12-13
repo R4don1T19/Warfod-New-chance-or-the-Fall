@@ -2592,6 +2592,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1993569018}
     - target: {fileID: 4034000051680207756, guid: 738defc8773d0e149b51223df2133fd7, type: 3}
+      propertyPath: MinigamePing
+      value: 
+      objectReference: {fileID: 5714430083304498899}
+    - target: {fileID: 4034000051680207756, guid: 738defc8773d0e149b51223df2133fd7, type: 3}
       propertyPath: newspaper.newspaper.Array.size
       value: 4
       objectReference: {fileID: 0}
@@ -2656,6 +2660,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 738defc8773d0e149b51223df2133fd7, type: 3}
+--- !u!1 &5714430083304498899 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1145200159260400513, guid: 738defc8773d0e149b51223df2133fd7, type: 3}
+  m_PrefabInstance: {fileID: 5714430083304498898}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
