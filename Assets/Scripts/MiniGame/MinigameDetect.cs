@@ -5,6 +5,7 @@ public class MinigameDetect : MonoBehaviour
     [SerializeField] private bool isReady = false;
     [SerializeField] private MinigameNewsPaper newspaper;
     [SerializeField] private GameObject CutSceneToOn;
+    [SerializeField] private GameObject MinigamePing;
 
     private string ZoneID => gameObject.name;
 
@@ -16,7 +17,7 @@ public class MinigameDetect : MonoBehaviour
 
         if (isReady && Input.GetKeyDown(KeyCode.E))
         {
-            StartCoroutine(MinigameManager.Instance.StartMiniGame(newspaper, CutSceneToOn));
+            StartCoroutine(MinigameManager.Instance.StartMiniGame(newspaper, CutSceneToOn, MinigamePing));
         }
     }
 
@@ -27,6 +28,7 @@ public class MinigameDetect : MonoBehaviour
             isReady = true;
             CutSceneToOn = collision.GetComponent<MinigameObject>().CutSceneToOn;
             newspaper = collision.GetComponent<MinigameObject>().newspaper;
+            MinigamePing = collision.transform.GetChild(0).gameObject;
 
             IconsUIEventTrigger.OnChangeIconUI(ZoneID, "Minigame"); // Мгновенный отклик
         }
@@ -39,6 +41,7 @@ public class MinigameDetect : MonoBehaviour
             isReady = false;
             newspaper = null;
             CutSceneToOn = null;
+            MinigamePing = null;
 
             IconsUIEventTrigger.OnChangeIconUI(ZoneID, "Empty"); // Мгновенный отклик
         }

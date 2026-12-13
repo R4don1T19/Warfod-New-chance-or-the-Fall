@@ -29,11 +29,12 @@ public class MinigameManager : MonoBehaviour
     {
         MiniGameUIObject.SetActive(false);
     }
-    public IEnumerator StartMiniGame(MinigameNewsPaper newspaper, GameObject CutSceneToOn)
+    public IEnumerator StartMiniGame(MinigameNewsPaper newspaper, GameObject CutSceneToOn, GameObject MinigamePing)
     {
         if (IsRunning || newspaper == null) yield break;
 
         IsRunning = true;
+        MinigamePing.SetActive(false);
         PlayerBaseMovement.Instance.enabled = false;
         Debug.Log("IS WORKING");
         MiniGameUIObject.SetActive(true);
