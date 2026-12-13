@@ -1215,7 +1215,7 @@ MonoBehaviour:
   skipSpaces: 1
   pitchRange: {x: 0.92, y: 1.08}
   volumeRange: {x: 0.7, y: 1}
-  volume: 0.35
+  volume: 0.05
   output: {fileID: 0}
 --- !u!114 &8933413836764082365
 MonoBehaviour:

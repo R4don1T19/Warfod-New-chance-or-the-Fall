@@ -30,7 +30,7 @@ public class TypingSfx : MonoBehaviour
 
     [Header("Разброс, чтобы не звучало механически")]
     [SerializeField] private Vector2 pitchRange = new Vector2(0.92f, 1.08f);
-    [SerializeField] private Vector2 volumeRange = new Vector2(0.7f, 1f);
+    [SerializeField] private float volumeRange = 0.05f;
 
     [Header("Микс")]
     [Range(0f, 1f)]
@@ -102,7 +102,7 @@ public class TypingSfx : MonoBehaviour
         next = (next + 1) % pool.Length;
 
         source.pitch = Random.Range(pitchRange.x, pitchRange.y);
-        source.PlayOneShot(clip, volume * Random.Range(volumeRange.x, volumeRange.y));
+        source.PlayOneShot(clip, volume * volumeRange);
     }
 
     /// <summary>Оборвать звук и сбросить счётчик — например, если диалог закрыли досрочно.</summary>
