@@ -1074,6 +1074,7 @@ GameObject:
   - component: {fileID: 7658492747855164897}
   - component: {fileID: 3480355762359095768}
   - component: {fileID: 4513821810343819904}
+  - component: {fileID: 2103038727590164331}
   - component: {fileID: 8933413836764082365}
   - component: {fileID: 5510025548310671348}
   m_Layer: 0
@@ -1193,6 +1194,29 @@ MonoBehaviour:
   - {fileID: -7519252616926764995, guid: 513a1152397bcea47950cbef796eff14, type: 3}
   - {fileID: -108011233724583979, guid: 9127ef3531a548b49a17a56e49ca9a38, type: 3}
   - {fileID: -4181906289457810447, guid: 6ea51aff09974fa4389b52cd79cd0f5e, type: 3}
+--- !u!114 &2103038727590164331
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7792412942466879340}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cdab0f95b1a1c540b8f006090aed685, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TypingSfx
+  clips:
+  - {fileID: 8300000, guid: 1b8f2b54a0ad79a47bb88e8e79eed6c6, type: 3}
+  - {fileID: 8300000, guid: a1fc97542a84f7b4b9ae87f7b7ac3e99, type: 3}
+  - {fileID: 8300000, guid: a34c0f6b42da83046bb25a9661e5d111, type: 3}
+  - {fileID: 8300000, guid: 76bbd618382573d489bd1b085356e740, type: 3}
+  charsPerBlip: 2
+  skipSpaces: 1
+  pitchRange: {x: 0.92, y: 1.08}
+  volumeRange: {x: 0.7, y: 1}
+  volume: 0.35
+  output: {fileID: 0}
 --- !u!114 &8933413836764082365
 MonoBehaviour:
   m_ObjectHideFlags: 0
