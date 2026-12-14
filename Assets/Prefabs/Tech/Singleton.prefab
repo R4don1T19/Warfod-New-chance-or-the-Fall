@@ -1077,6 +1077,7 @@ GameObject:
   - component: {fileID: 2103038727590164331}
   - component: {fileID: 8933413836764082365}
   - component: {fileID: 5510025548310671348}
+  - component: {fileID: 1643783973270608868}
   m_Layer: 0
   m_Name: Singleton
   m_TagString: Untagged
@@ -1125,6 +1126,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LocationsTransit
   CutSceneTransit: 0
+  doorOpenClips:
+  - {fileID: 8300000, guid: e133149aa4dd61f4f93213fb60cec977, type: 3}
+  - {fileID: 8300000, guid: 6067497b3926abc43af7a1705441f0bc, type: 3}
+  doorOpenVolume: 0.133
+  doorOpenDelay: 0.1
 --- !u!114 &5910430547216689417
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1194,6 +1200,10 @@ MonoBehaviour:
   - {fileID: -7519252616926764995, guid: 513a1152397bcea47950cbef796eff14, type: 3}
   - {fileID: -108011233724583979, guid: 9127ef3531a548b49a17a56e49ca9a38, type: 3}
   - {fileID: -4181906289457810447, guid: 6ea51aff09974fa4389b52cd79cd0f5e, type: 3}
+  pageTurnClips:
+  - {fileID: 8300000, guid: c2a65966d1b28f34ab1d0232bd01a378, type: 3}
+  pageTurnVolume: 0.106
+  playOnFirstPaper: 1
 --- !u!114 &2103038727590164331
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1214,7 +1224,7 @@ MonoBehaviour:
   charsPerBlip: 2
   skipSpaces: 1
   pitchRange: {x: 0.92, y: 1.08}
-  volumeRange: {x: 0.7, y: 1}
+  volumeRange: 0.05
   volume: 0.05
   output: {fileID: 0}
 --- !u!114 &8933413836764082365
@@ -1243,19 +1253,28 @@ MonoBehaviour:
     - FrolansWorkOffice1B
     - Street1A
     - Street1B
-  - groupName: Second Day
+  - groupName: Third Day
     musicClip: {fileID: 8300000, guid: 2514a3618297f5c48b1debcdd22ceb4e, type: 3}
     sceneNames:
-    - FrolansHouseCorridor2A
-    - FrolansHouseCorridor2B
-    - FrolansHouseRoom2
-    - FrolansWorkCorridor2A
-    - FrolansWorkCorridor2B
-    - FrolansWorkOffice2A
-    - FrolansWorkOffice2B
-    - Street2A
-    - Street2B
-    - Street2C
+    - FrolansHouseCorridor3
+    - FrolansHouseRoom3A
+    - FrolansHouseRoom3B
+    - FrolansWorkCorridor3A
+    - FrolansWorkCorridor3B
+    - FrolansWorkOffice3A
+    - FrolansWorkOffice3B
+    - Street3A
+    - Street3B
+  - groupName: Fourth day
+    musicClip: {fileID: 8300000, guid: f744756bfcaf8ee42a80590053e420e2, type: 3}
+    sceneNames:
+    - FrolansHouseCorridor4
+    - FrolansHouseRoom4
+    - Street4
+  - groupName: Ending
+    musicClip: {fileID: 8300000, guid: 79edf1cf613315e4694087e843a27c5e, type: 3}
+    sceneNames:
+    - ENDING
 --- !u!82 &5510025548310671348
 AudioSource:
   m_ObjectHideFlags: 0
@@ -1353,6 +1372,21 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &1643783973270608868
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7792412942466879340}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf0eaae865f7f104abfc8cb6a01d32cc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SfxManager
+  output: {fileID: 0}
+  voices: 10
+  masterVolume: 1
 --- !u!1 &7933532500757466070
 GameObject:
   m_ObjectHideFlags: 0

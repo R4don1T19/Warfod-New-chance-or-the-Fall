@@ -404,6 +404,7 @@ GameObject:
   - component: {fileID: 3580557712619929858}
   - component: {fileID: 4476412287160384146}
   - component: {fileID: 2375025142085761733}
+  - component: {fileID: 8580191678381533286}
   m_Layer: 0
   m_Name: Sprite
   m_TagString: Untagged
@@ -508,6 +509,26 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &8580191678381533286
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4042846513993665105}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09eb35671c8f9f44b80e6105d9cf5192, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FootstepEvent
+  steps:
+  - {fileID: 8300000, guid: 11c8468fc8c543c4aa7afe50c4087fef, type: 3}
+  - {fileID: 8300000, guid: 6140b4b6c730a4c4587cd44ee10e854f, type: 3}
+  - {fileID: 8300000, guid: 67fe13dc5b6098b428403cdd46180f67, type: 3}
+  - {fileID: 8300000, guid: ef299bb90f87c6340adb429d10d06049, type: 3}
+  volume: 0.35
+  pitchRange: {x: 0.94, y: 1.06}
+  alternate: 1
 --- !u!1 &7341972990874934986
 GameObject:
   m_ObjectHideFlags: 0
@@ -651,6 +672,7 @@ MonoBehaviour:
   newspaper:
     newspaper: []
   CutSceneToOn: {fileID: 0}
+  MinigamePing: {fileID: 0}
 --- !u!61 &4432453338236877054
 BoxCollider2D:
   m_ObjectHideFlags: 0
