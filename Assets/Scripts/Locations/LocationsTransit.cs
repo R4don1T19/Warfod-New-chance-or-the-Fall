@@ -1,10 +1,20 @@
-using System.Runtime.CompilerServices;
+using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+
 public class LocationsTransit : MonoBehaviour
 {
     public static LocationsTransit Instance;
     public bool CutSceneTransit = false;
+
+    // --- ДОБАВЛЕНО: звук открывания двери ---
+    [Header("Звук двери при переходе")]
+    [SerializeField] private AudioClip[] doorOpenClips;
+    [Range(0f, 1f)]
+    [SerializeField] private float doorOpenVolume = 0.75f;
+    [Tooltip("Задержка, чтобы скрип попал в начало затемнения, а не в момент нажатия")]
+    [SerializeField] private float doorOpenDelay = 0.1f;
+
     private PlayerDoorDetect PDD;
     private Transform SpawnerTransform;
     private Rigidbody2D rb;
@@ -16,6 +26,7 @@ public class LocationsTransit : MonoBehaviour
     private float FixedTimeForFE = 1f;
     private string FixedScene;
     private bool _doorIconShown;
+
     private void Awake()
     {
         if (Instance == null)
@@ -25,10 +36,12 @@ public class LocationsTransit : MonoBehaviour
         }
         Destroy(gameObject);
     }
+
     private void Start()
     {
         PDD = PlayerBaseMovement.Instance.GetComponentInChildren<PlayerDoorDetect>();
     }
+
     private void Update()
     {
         if (PDD == null) return;
@@ -51,13 +64,14 @@ public class LocationsTransit : MonoBehaviour
                 Transit(PDD.SceneToLoad);
         }
     }
+
     private void FindTheCorrectDoor(string ToID)
     {
         if (ToID == null)
             return;
 
         LocationsDoorID[] DoorsList = FindObjectsByType<LocationsDoorID>();
-        foreach(LocationsDoorID Door in DoorsList)
+        foreach (LocationsDoorID Door in DoorsList)
         {
             if (Door.FromID == ToID)
             {
@@ -67,6 +81,7 @@ public class LocationsTransit : MonoBehaviour
             }
         }
     }
+
     private void Transit(string LocalScene)
     {
         ToID = PDD.ToID;
@@ -75,20 +90,35 @@ public class LocationsTransit : MonoBehaviour
         PlayerBaseMovement.Instance.enabled = false;
         FixedScene = LocalScene;
 
+        // --- ДОБАВЛЕНО: скрип двери до затемнения ---
+        StartCoroutine(PlayDoorOpen());
+
         CameraFadeEffect.Instance.OnFadeComplete += AfterFadeEffect;
         StartCoroutine(CameraFadeEffect.Instance.FadeEffect(BlackFE, FixedTimeForFE));
     }
+
+    // --- ДОБАВЛЕНО ---
+    private IEnumerator PlayDoorOpen()
+    {
+        if (doorOpenDelay > 0f)
+            yield return new WaitForSeconds(doorOpenDelay);
+
+        SfxManager.PlayRandomClip(doorOpenClips, doorOpenVolume, new Vector2(0.97f, 1.03f));
+    }
+
     private void AfterFadeEffect()
     {
         CameraFadeEffect.Instance.OnFadeComplete -= AfterFadeEffect;
         SceneManager.LoadScene(FixedScene);
         FixedScene = null;
     }
+
     private void ChangePosition()
-    {  
+    {
         PlayerBaseMovement.Instance.ChangePositionOnTransit(SpawnerTransform.position);
         Debug.Log("Change Position");
     }
+
     private void OnSceneLoad(Scene scene, LoadSceneMode mode)
     {
         DataForBorders DFB = FindAnyObjectByType<DataForBorders>();
@@ -109,6 +139,7 @@ public class LocationsTransit : MonoBehaviour
             HasTransit = false;
             return;
         }
+
         if (HasTransit)
         {
             FindTheCorrectDoor(ToID);
@@ -118,10 +149,12 @@ public class LocationsTransit : MonoBehaviour
             HasTransit = false;
         }
     }
+
     private void OnEnable()
     {
         SceneManager.sceneLoaded += OnSceneLoad;
     }
+
     private void OnDisable()
     {
         SceneManager.sceneLoaded -= OnSceneLoad;

@@ -80,7 +80,7 @@ public class SoundtrackSingleton : MonoBehaviour
 
     private IEnumerator CrossfadeRoutine(AudioClip newClip)
     {
-        float targetVolume = 0.3f; // Или ваша сохранённая громкость из настроек
+        float targetVolume = 0.046f; // Или ваша сохранённая громкость из настроек
 
         // 1. Плавно затухаем текущий трек, если он играет
         if (musicSource.isPlaying)

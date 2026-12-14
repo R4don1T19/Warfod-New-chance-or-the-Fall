@@ -12,6 +12,15 @@ public class MinigameManager : MonoBehaviour
     [SerializeField] private float pauseBeforeReaction;
     [SerializeField] private Image UIPaper;
     [SerializeField] private Sprite[] PaperType;
+
+    // --- ДОБАВЛЕНО: шелест страницы ---
+    [Header("Звук страницы")]
+    [SerializeField] private AudioClip[] pageTurnClips;
+    [Range(0f, 1f)]
+    [SerializeField] private float pageTurnVolume = 0.6f;
+    [Tooltip("Играть шелест и на первой газете (когда её достают)")]
+    [SerializeField] private bool playOnFirstPaper = false;
+
     public static MinigameManager Instance;
     private bool IsRunning = false;
 
@@ -25,26 +34,34 @@ public class MinigameManager : MonoBehaviour
         }
         Destroy(gameObject);
     }
+
     private void Start()
     {
         MiniGameUIObject.SetActive(false);
     }
-    public IEnumerator StartMiniGame(MinigameNewsPaper newspaper, GameObject CutSceneToOn, GameObject MinigamePing)
+
+    public IEnumerator StartMiniGame(MinigameNewsPaper newspaper, GameObject CutSceneToOn, GameObject minigamePing)
     {
         if (IsRunning || newspaper == null) yield break;
-
+        minigamePing.SetActive(false);
         IsRunning = true;
-        MinigamePing.SetActive(false);
         PlayerBaseMovement.Instance.enabled = false;
         Debug.Log("IS WORKING");
         MiniGameUIObject.SetActive(true);
         try
         {
-            foreach (MinigameSample news in newspaper.newspaper)
+            // было foreach — нужен индекс, чтобы не шелестеть на первом листе
+            var papers = newspaper.newspaper;
+            for (int i = 0; i < papers.Count; i++)
             {
+                if (i > 0 || playOnFirstPaper)
+                    SfxManager.PlayRandomClip(pageTurnClips, pageTurnVolume, new Vector2(0.97f, 1.03f));
+
+                MinigameSample news = papers[i];
+
                 UIPaper.sprite = PaperType[(int)news.paperType];
                 header.text = Loc.Get(news.name + "_header", news.header);   // было news.header
-                textField.text = Loc.Get(news.name + "_text", news.text);     // было news.text
+                textField.text = Loc.Get(news.name + "_text", news.text);    // было news.text
                 bottom.text = Loc.Get(news.name + "_bottom", news.bottom);   // было news.bottom
 
                 yield return null;
@@ -66,6 +83,7 @@ public class MinigameManager : MonoBehaviour
             CutSceneToOn.SetActive(true);
         }
     }
+
     private void ClearLines()
     {
         header.text = null;
