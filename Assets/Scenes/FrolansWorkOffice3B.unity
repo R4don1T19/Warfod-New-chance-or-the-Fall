@@ -136,6 +136,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 394965242}
     - target: {fileID: 4034000051680207756, guid: 738defc8773d0e149b51223df2133fd7, type: 3}
+      propertyPath: MinigamePing
+      value: 
+      objectReference: {fileID: 18456729}
+    - target: {fileID: 4034000051680207756, guid: 738defc8773d0e149b51223df2133fd7, type: 3}
       propertyPath: newspaper.newspaper.Array.size
       value: 1
       objectReference: {fileID: 0}
@@ -188,6 +192,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 738defc8773d0e149b51223df2133fd7, type: 3}
+--- !u!1 &18456729 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1145200159260400513, guid: 738defc8773d0e149b51223df2133fd7, type: 3}
+  m_PrefabInstance: {fileID: 18456728}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &52744787
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -925,7 +934,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1209619145319628522, guid: 97bf19b8e194316409a46f73eb084638, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.02
+      value: 0.1
       objectReference: {fileID: 0}
     - target: {fileID: 1209619145319628522, guid: 97bf19b8e194316409a46f73eb084638, type: 3}
       propertyPath: m_LocalPosition.z
@@ -2193,7 +2202,7 @@ Transform:
   m_GameObject: {fileID: 1540341222}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -10.08, y: 1.733, z: 0}
+  m_LocalPosition: {x: -10.08, y: 1.03, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
