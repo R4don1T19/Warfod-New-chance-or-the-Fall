@@ -1,7 +1,7 @@
 **Warfods Shadows: New Chance or The Fall.**
 
 Жизнь в Яирисе заметно потухает. Главный герой пытается разобраться в причинах падения, но сталкивается с одной большой системой, которая только зарождается.
-Оно дает ему правду, а также дальнейший путь, но шанс ли это или же очередное падение?
+Она дает ему правду, а также дальнейший путь, но шанс ли это или же очередное падение?
 Четыре дня из его жизни решают, кем он выйдет из этой истории.
 
 > Готово к релизу. Независимый проект, сделанный в одиночку.
@@ -76,7 +76,7 @@ Assets/
 ├── Fonts/             Liter, Tinos (SIL OFL)
 ├── Prefabs/           Tech (менеджеры), NPC and Player, UI, Weather, декорации
 ├── Resources/         Localization_en.txt, Loc.cs, таблица перевода
-├── Scenes/            32 сцены
+├── Scenes/            32 сцены(главных сцен пять, но все они разные на каждый игровой день)
 ├── Scripts/
 │   ├── Audio/             TypingSfx, SfxManager
 │   ├── Camera/            поведение камеры, параллакс, затемнения
@@ -90,7 +90,7 @@ Assets/
 │   ├── SoundTrackBehavoiur/ музыка по сценам
 │   └── UI/                иконки действий, подсказки клавиш
 ├── Settings/          профили URP
-├── SoundTracks/       6 треков
+├── SoundTracks/       6 треков(5 треков + 1 укороченный)
 ├── Sprites/           графика
 └── TextMesh Pro/
 ```
@@ -134,7 +134,7 @@ Assets/
 
 - **Нет системы сохранений**: прохождение идёт за один сеанс, прогресс не сохраняется.
 - Громкость не регулируется; отдельных ползунков музыки и эффектов нет.
-- Игра не тестировалась на геймпаде и врят-ли будет работать из-за старой системы Input.
+- Игра не тестировалась на геймпаде и вряд ли будет работать из-за старой системы Input.
 
 ## Сторонние материалы
 
@@ -151,9 +151,9 @@ Assets/
 
 ## English summary
 
-**Warfod: A New Chance or the Fall** is a 2D narrative game about Frolan, a newspaperman
+**Warfods Shadows: New Chance or The Fall** is a 2D narrative game about Frolan, a newspaperman
 in the dying city of Yairis, while a young state called Warfod rises in the west. Read
-the news you publish, talk to people who cannot leave, and decide what to do with a letter
+the news you publish, talk to people who cannot leave, and find out what to do with a letter
 that was never meant for you. 5 scenes, 45 dialogues, 14 newspaper interludes, three endings,
 Russian and English localization. Built with Unity 6000.5.7f1, URP 2D, C#.
 
