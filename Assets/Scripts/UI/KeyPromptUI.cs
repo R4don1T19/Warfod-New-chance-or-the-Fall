@@ -20,7 +20,6 @@ public class KeyPromptUI : MonoBehaviour
     private List<ActiveZone> _activeZones = new List<ActiveZone>();
     private Coroutine _fadeCoroutine;
     private string _currentVisualState = "";
-    private string _currentZoneID = "";
 
     private void Awake()
     {

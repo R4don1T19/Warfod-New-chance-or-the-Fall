@@ -10,7 +10,7 @@ public class MainMenuFadeEffect : MonoBehaviour
         if (Instance == null)
         {
             Instance = this;
-            DontDestroyOnLoad(gameObject);
+            DontDestroyOnLoad(this);
             return;
         }
         Destroy(gameObject);

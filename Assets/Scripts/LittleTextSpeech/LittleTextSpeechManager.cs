@@ -53,10 +53,16 @@ public class LittleTextSpeechManager : MonoBehaviour
             isReady = false;
             if (!isReaction)
             {
-                PlayerBaseMovement.Instance.enabled = true;
-                LTSObject.SetActive(false);
+                if (PlayerBaseMovement.Instance != null)
+                    PlayerBaseMovement.Instance.enabled = true;
+
+                if (LTSObject != null)
+                    LTSObject.SetActive(false);
             }
-            textFieldGameObject.SetActive(false);
+
+            if (textFieldGameObject != null)
+                textFieldGameObject.SetActive(false);
+
             TypeCoroutine = null;
         }
     }

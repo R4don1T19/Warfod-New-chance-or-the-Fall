@@ -1,9 +1,6 @@
 using System.Collections;
 using TMPro;
-using Unity.VisualScripting;
-using UnityEditor.Build.Player;
 using UnityEngine;
-using UnityEngine.Playables;
 using UnityEngine.UI;
 
 public class DialogueManager : MonoBehaviour
