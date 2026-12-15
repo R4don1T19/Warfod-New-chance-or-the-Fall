@@ -583,7 +583,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5293776418997468824, guid: 588e827ffc069cc42b5ba7083b7efa75, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 25.87
+      value: 25.64
       objectReference: {fileID: 0}
     - target: {fileID: 5293776418997468824, guid: 588e827ffc069cc42b5ba7083b7efa75, type: 3}
       propertyPath: m_LocalPosition.y
@@ -1659,6 +1659,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LocationsTransit
   CutSceneTransit: 0
+  doorOpenClips: []
+  doorOpenVolume: 0.75
+  doorOpenDelay: 0.1
 --- !u!114 &1077532732
 MonoBehaviour:
   m_ObjectHideFlags: 0
