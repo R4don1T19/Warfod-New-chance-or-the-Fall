@@ -1,4 +1,5 @@
 **Warfods Shadows: New Chance or The Fall.**
+
 itch.io page with Screenshots: https://r4don1t.itch.io/wsncotf
 
 Жизнь в Яирисе заметно потухает. Главный герой пытается разобраться в причинах падения, но сталкивается с одной большой системой, которая только зарождается.
