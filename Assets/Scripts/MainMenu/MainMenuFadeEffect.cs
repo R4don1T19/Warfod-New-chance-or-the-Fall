@@ -5,23 +5,28 @@ public class MainMenuFadeEffect : MonoBehaviour
 {
     public static MainMenuFadeEffect Instance { get; private set; }
     [SerializeField] private Image FadeImage;
+
     private void Awake()
     {
-        if (Instance == null)
-        {
-            Instance = this;
-            DontDestroyOnLoad(this);
-            return;
-        }
-        Destroy(gameObject);
+        Instance = this;
     }
+
+    private void OnDestroy()
+    {
+        if (Instance == this) Instance = null;
+    }
+
     private void Start()
     {
+        if (FadeImage == null) return;
         FadeImage.gameObject.SetActive(true);
         StartCoroutine(FadeEffect(0f, 5));
     }
+
     public IEnumerator FadeEffect(float targetAlfa, float duration)
     {
+        if (FadeImage == null) yield break;
+
         FadeImage.gameObject.SetActive(true);
 
         float startAlfa = FadeImage.color.a;
